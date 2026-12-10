@@ -1,0 +1,24 @@
+Build websites with Framer’s native canvas, Stacks, Grids, Text Styles, components, variants, forms, and interactions. Use this skill when creating a page, implementing Figma, or reviewing an existing Framer layout.
+
+Layout
+• When Figma is supplied, inspect its frame at the design viewport. Match layout, line breaks, typography, image crops, borders, and alignment. Use the defaults below for new work or when the user requests a spacing change.
+• Make sections and cards Fill width and Fit Content height. Use a centered Fill-width container with the reference Max Width. Keep long text Fill width and Fit Content height. Use Fit Content and padding for inline controls, Fill for full-row controls, and Fill plus an aspect ratio for media. Wrap or stack columns on smaller screens. Keep fixed width and height off layout layers.
+• Keep content in flow. Reserve Absolute for an actual overlap, such as a photo badge or an animated fill inside a button. The in-flow content or aspect ratio sizes its parent. Build editorial empty columns as Grid tracks.
+• Use native components for the header, footer, buttons, forms, and repeated UI. Place instances on pages and expose editable content and actions. Use native variants for differences in appearance and state. Never add custom code, code components, overrides, injected CSS or JavaScript, or code embeds.
+
+Space
+• Use 4, 8, 16, 32, 64 and 128 px for positive gaps and padding. Put each major section’s padding on its own background. Use 128 px at the top AND bottom on desktop, and 64 px per edge on phone. Set the page Stack gap to zero. Adjacent sections then give 256 px between content on desktop and 128 px on phone. On tablet, switch to 64 when the composition stacks.
+• Use 64 desktop / 32 phone from a section introduction to its grid or media, 32 before an action, 16 from heading to copy or between fields, 8 from image to caption or label to control, and 4 for gallery seams or tightly paired marks. Full-bleed sections may meet flush. Inspect a sticky sequence in its active state before copying a blank area.
+
+Type
+• Use one H1, H2 for major sections, and H3/H4 only for nested topics. Reuse native Text Styles. For new work start here, given as font size / line height in px, desktop then phone: H1 64/68 → 40/44, H2 48/56 → 32/38, H3 32/40 → 24/30, H4 24/30 → 20/26. At both widths use P Lead 20/30, P 16/24, P Small 14/20 and P XS 12/16 for short metadata.
+• Set line height separately from Stack gap. REC’s desktop statement uses 40/40, Bookliva’s editorial intro 20/36, and Talkee’s course descriptions 20/28. Choose leading by the text’s job and actual font. Test multiline text and long labels at phone width.
+
+Buttons and navigation
+• Use one shared Button component with Primary, Secondary and Submit appearances and their interaction states. Expose label, icon, and action. Keep one interactive target. Use real links for navigation and native form submit behavior and states for submission. Reuse the same Form instance design wherever the form appears.
+• On arrow-button hover, turn the background black and the text white. Move the arrow in its own direction. On filled submit hover, slide the colored fill out to the right to reveal white with matching text and border. Reverse on mouse leave.
+• Use the same three strokes in Closed and Open hamburger variants. Move the outer strokes to the middle by one stroke thickness plus their gap, rotate them +45° and −45°, and fade the middle stroke out. Link the icon and panel to the same state. Keep the toggle accessible and closed links out of the tab order.
+• Start every page with the menu and dropdowns closed. Reset a persistent header on link activation. For rolling navigation labels, clip each letter pair, stagger the upward roll left to right, reverse on leave, and keep one accessible link label.
+
+Preview
+Compare screenshots with Figma at the supplied width. Check desktop, tablet, phone and widths between them. Try a longer title and a field error. Test hover and return, keyboard activation, menu open/close, link navigation, and Back. Check for clipped text, double section gaps, and horizontal overflow.
