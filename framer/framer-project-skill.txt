@@ -20,5 +20,11 @@ Buttons and navigation
 • Use the same three strokes in Closed and Open hamburger variants. Move the outer strokes to the middle by one stroke thickness plus their gap, rotate them +45° and −45°, and fade the middle stroke out. Link the icon and panel to the same state. Keep the toggle accessible and closed links out of the tab order.
 • Start every page with the menu and dropdowns closed. Reset a persistent header on link activation. For rolling navigation labels, clip each letter pair, stagger the upward roll left to right, reverse on leave, and keep one accessible link label.
 
+Motion, CMS and forms
+• Use Appear for layer entrances, Text for character, word or line reveals, and Layer in View for below-the-fold content. Use Scroll Transform for scroll-linked movement and keep media zoom inside a clipped frame.
+• Use native variants for rolling labels and responsive carousel autoplay. Preserve the original hit targets, manual controls, and destinations. Preview complete motion at desktop, tablet and phone widths with reduced motion and keyboard checks.
+• Bind each repeated CMS card to its own Collection List slug. Confirm that the published destination title matches the card.
+• Set visible icon colors on native date and time inputs and verify browser validation.
+
 Preview
 Compare screenshots with Figma at the supplied width. Check desktop, tablet, phone and widths between them. Try a longer title and a field error. Test hover and return, keyboard activation, menu open/close, link navigation, and Back. Check for clipped text, double section gaps, and horizontal overflow.

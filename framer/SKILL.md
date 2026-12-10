@@ -86,6 +86,48 @@ Build the header, footer, buttons, forms, and repeated UI as native components. 
 
 **Three-line hamburger to X.** Put three strokes in a compact vertical Stack inside the header’s toggle. Create Closed and Open variants with the same three layers. In Open, translate the top stroke down and the bottom stroke up by one stroke thickness plus the gap. Rotate them +45° and −45° about their centers and fade the middle stroke to zero. Reverse the transition on close. Bind the icon and menu panel to the same state. Keep the toggle in place, label its action, and provide a visible keyboard focus state. Closed links must leave the tab order. Set Closed as the initial state on every route. When a link is activated, reset the shared header and any dropdown before following the destination, including with a persistent header.
 
+## Rename a project brand
+
+For an existing project-wide rename, use Framer MCP when connected. Check the project title, site and page metadata, the shared layout's Navigation and Footer, component defaults and overrides, CMS field labels and values, and the project’s editor guides and skills. Use native text replacement to preserve formatting and recheck any breakpoint with its own copy. Inspect guide screenshots and optional logo artwork for text baked into the images. Regenerate guide cover previews from the updated guide frames where possible. Use the existing business address until an updated contact destination is confirmed.
+
+## Form confirmation pages
+
+Create a native confirmation page and set the form’s On Success redirect to its route. Confirm the saved redirect at each breakpoint, and verify the return link and page layout in Preview. For a compact return link over a photo, group the label and decorative arrow in a single native link with an 8px gap and a 44px minimum target height. Keep the arrow in a fixed-size track inside the link component. In a native Hover variant, shift an up-right arrow 4px right and 4px up while the label and target stay still. Check hover on the label and mouse leave in interactive Preview.
+
+For native date and time fields, set a visible Icon Color on both inputs. Framer uses that color for its default calendar and clock icons. Keep the date and time input types and their associated labels. Check the icons on all breakpoints and confirm the fields accept and validate native browser values.
+
+## Sequence a hero entrance
+
+Use the existing paragraph layer’s native Text Effect with On Appear and Per Word. For a subtle 3D fade, start at zero opacity, with a small vertical offset and X-axis tilt. Use a short ease-out and stagger the words. Start the decorative layer’s native Appear effect just after the last word settles. When a positioned image should pop in place, leave the breakpoint positioning on the outer frame and animate scale and opacity on an inset artwork layer. This keeps the image centered while it scales. Replay from a fresh load in Preview at each breakpoint to check the order and final layout.
+
+For a CMS detail page that should match Home's entrance, copy the native text effect from the corresponding Home layer at each breakpoint. Preserve text and image bindings. Keep the cover frame clipped and animate the photo on an absolute child so the headline, contrast overlay, and cover dimensions stay steady. Compare the settled crop on multiple CMS records and check the entrance in interactive Preview.
+
+## Autoplay a carousel built with variants
+
+Set each slide variant's native On Appear interaction to switch to the next slide after a delay. Link the last slide back to the first and keep each breakpoint's cycle within its own variant group. Give the first slide time to settle after any hero entrance. Keep the existing click and tap interactions. Verify the saved variant targets, then check a full cycle and manual navigation in Preview.
+
+## Animate accordion entrances
+
+For a top-to-bottom FAQ reveal, add native Layer in View effects to the existing question instances. Give successive rows short staggered delays and keep the effect from replaying when users scroll back. Check pointer and keyboard activation and answer wrapping on Phone.
+
+## Share header and footer controls across breakpoints
+
+Expose editable content as native variables on the existing header or footer component. Set instance values on Desktop in the shared layout and leave the Tablet and Phone instances to inherit them with their own variant selections. Inspect link wrappers inside every component variant, since an existing fixed link can shadow a binding from the primary variant. Bind menu labels to visible text and accessible link labels, and preserve the mobile drawer's close-on-link action. For a rolling label built from separate letter layers, map the original label to its individual letters and send custom text to the first clipping layer so it rolls as a whole. Bind portrait image variables to the existing fills. Test a temporary label change and image swap across breakpoints, then restore the original content.
+
+## Link repeated CMS cards to their detail pages
+
+On the repeated card wrapper, use the CMS detail page and bind the slug from the Collection List that supplies the card's title and image. On a detail page, keep the current item's slug for the exclusion filter and use each related card's own list slug for its link. Verify the resolved URLs on the archive, featured cards, and related cards. On the published site, click the card action and confirm that the destination title matches the card.
+
+## Offer text or a logo in a ticker
+
+Use a native item component with Text and Image variants and two content controls for the label and logo. Keep the item background transparent and size it to fit its visible content. Give the image a fixed height and fit-to-image width. Replace text items in their existing ticker positions and preserve the ticker, separators, and fade. Test both variants on each breakpoint and restore the original content after checking.
+
+## Sequence scroll reveals
+
+Use a short native Text Effect on section headings and a Layer in View effect on each card. Let cards near each other start slightly apart and finish at full opacity. Time each card from its own viewport entry on mobile. Remove overlapping entrance effects on parent groups so the same content does not fade twice. Check a fresh Preview load at each breakpoint.
+
 ## Verify in Framer Preview
 
 Compare rendered screenshots with the supplied Figma frame at the same viewport. Check text wraps, line heights, gutters, section edges, alignment, images and borders. Resize through desktop, tablet, phone, and between breakpoints. Try a longer label or field error and check that Fit-height content grows without clipping or horizontal scroll. Test button hover and return, keyboard activation, and three strokes → X → three strokes. Follow a menu link to a new page and use Back to check the closed state.
+
+Use the companion `framer-effects` skill for the named effect catalog, motion recipes, and playback checks. For a specific slideshow, CMS composition, sticky sequence, or existing interactive component, consult the [native Framer pattern library](references/native-patterns.md). The layout and sizing rules above govern new work.
