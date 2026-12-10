@@ -1,0 +1,28 @@
+---
+name: framer-template-documentation
+description: Create or update Framer template documentation, illustrated User Guides, Agent Guides, Quick Start boards, design-system references, and native Framer project skills. Use when onboarding template buyers, documenting customization, or checking coverage of Home sections, CMS detail pages, shared headers, and new pages.
+---
+
+# Framer Template Documentation
+
+Build documentation inside the Framer template so a buyer can make the first edit and find instructions for every supported customization.
+
+## Inspect the template
+
+1. Identify the destination project and any reference templates named by the user. Use the connected Framer tools or current Framer CLI workflow. Read project pages, breakpoints, shared layouts, components, CMS fields, existing documentation, and native project skills.
+2. Make a coverage map from the target's actual structure. Include each Home section, shared navigation and footer, forms, listings, CMS detail templates, page mastheads, and standalone-page creation when relevant. Include other flows the template actually has.
+3. Use reference projects for documentation structure and screenshot treatment. Use the destination's own theme, UI, field names, and links. Keep reference projects read-only.
+
+## Build the guides
+
+- Make **01 – User Guide** a manual editing guide under Pages → Design. Put a real, pointer-free Framer editor screenshot next to the instructions it explains. Cover the theme, shared layout, every Home section, CMS, inner pages, and review steps. Read [Framer guide layout and screenshots](references/framer-guides.md).
+- Make **02 – Customize with Agent** a prompt library under Pages → Design. Register the commands as native Framer project skills and include a copyable example for each. Read [Native project skills and coverage](references/project-agent-skills.md).
+- Refresh the template's Quick Start board and design-system documentation when they repeat guide titles, skill lists, counts, palettes, or screenshots. Use the same actual project state in every deliverable.
+- For OFFCUT or a comparable salon template, use [the OFFCUT worked example](references/offcut-example.md) for the earlier implementation, command coverage, and project-specific decisions.
+
+## Verify the handoff
+
+- Read back the Framer guide nodes and saved project skills. Match every displayed slash command to an installed command and verify the coverage map against the actual template.
+- Render sample guide sections. Inspect legibility, contrast, screenshot framing, captions, and the absence of the mouse pointer. Check all captured images for sensitive or unrelated UI.
+- For documentation-only work, verify the site's content and responsive behavior are preserved. Apply template edits natively and ask the owner before adding or changing custom site code. Keep guide changes in the editor unless the user requests publication.
+- Give links to the guides and summarize the coverage. Report any capture, registration, or verification that remains incomplete.
