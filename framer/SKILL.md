@@ -105,7 +105,7 @@ For a CMS detail page that should match Home's entrance, copy the native text ef
 
 ## Autoplay a carousel built with variants
 
-Set each slide variant's native On Appear interaction to switch to the next slide after a delay. Link the last slide back to the first and keep each breakpoint's cycle within its own variant group. Give the first slide time to settle after any hero entrance. Keep the existing click and tap interactions. Verify the saved variant targets, then check a full cycle and manual navigation in Preview.
+At breakpoints where autoplay is requested, set each slide variant's native On Appear interaction to switch to the next slide after a delay. Link the last slide back to the first and keep each breakpoint's cycle within its own variant group. Give the first slide time to settle after any hero entrance. Keep the existing click and tap interactions. Use the native swipe zones for a manual Phone variant and leave its delayed actions empty. Verify the saved variant targets, then check a full cycle and manual navigation in Preview.
 
 ## Animate accordion entrances
 
@@ -132,3 +132,7 @@ Use a short native Text Effect on section headings and a Layer in View effect on
 Compare rendered screenshots with the supplied Figma frame at the same viewport. Check text wraps, line heights, gutters, section edges, alignment, images and borders. Resize through desktop, tablet, phone, and between breakpoints. Try a longer label or field error and check that Fit-height content grows without clipping or horizontal scroll. Test button hover and return, keyboard activation, and three strokes → X → three strokes. Follow a menu link to a new page and use Back to check the closed state.
 
 Use the companion `framer-effects` skill for the named effect catalog, motion recipes, and playback checks. See the [native Framer pattern library](references/native-patterns.md) for CMS layouts, plan-specific fallbacks, shared layout canvas sizing, and recolourable SVG artwork. The layout and sizing rules above govern new work.
+
+## Maintain verified patterns
+
+After a major Framer change, save the reusable technique, the conditions that make it work, and how it was verified. Put project-specific settings in the matching project skill. Keep this local skill and its authorized GitHub copy in sync. Use the relevant existing reference and keep routine cosmetic adjustments out of the skill unless they establish a reusable pattern.

@@ -6,6 +6,7 @@ Outcut uses **01 – User Guide**, **02 – Customize with Agent**, an off-page 
 
 - The User Guide shows editing controls beside the instructions they support. Captures include the shared layout selector, carousel inspector, service entry and field list, testimonial editor, Journal article body, and Pages panel.
 - Quick Start groups the installed slash commands and shows both guide cards. Each Pages panel screenshot belongs to the matching card. Keep it inside the card’s stack so it cannot squeeze the neighbouring card.
+- The Agent Guide puts a highlighted Basic-only callout directly below the cover, with the copyable prompt and the Reviews control path buyers need after switching.
 - The design-system page shows named styles, native reusable components, and previews of full-width patterns. Use linked instances for cards, buttons, and FAQ rows. Pair full section previews with directions to the editable section or CMS template. A project default skill tells Agent to open the design system and nearest source before editing.
 
 ## Commands verified in the project

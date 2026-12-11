@@ -28,7 +28,7 @@ Match the supplied motion reference and preserve the existing layout, components
 | **Lightbox** | Open media in an enlarged overlay. Check its background, close control, Escape, and focus return. |
 | **Component variant transitions** | Coordinate several layers or states with a native interaction. Keep corresponding layers aligned between variants and verify every route into and out of each state. |
 
-Read [motion recipes](references/recipes.md) for staggered entrances, cover zooms, arrow, rolling navigation and phone button hover, accordions, ticker items, and variant autoplay. Check current controls against [Framer Academy’s animation overview](https://www.framer.com/academy/lessons/framer-animations-overview) and the [animation lessons](https://www.framer.com/academy/topics/animations).
+Read [motion recipes](references/recipes.md) for staggered entrances, cover zooms, arrow, rolling navigation and phone button hover, sliding drawers, accordions, ticker items, and variant carousels. Check current controls against [Framer Academy’s animation overview](https://www.framer.com/academy/lessons/framer-animations-overview) and the [animation lessons](https://www.framer.com/academy/topics/animations).
 
 ## Verify motion
 

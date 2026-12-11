@@ -24,6 +24,8 @@ To make those focus variants respond to drag, place a transparent native Slidesh
 
 For side-photo drag, use the same input in stationary frames covering only each visible preview. Keep the preview's keyboard button independent of the drag input. Wire a tap on the neutral slot to the preview's own focus variant. Use a transparent fill on the input component root. Verify repeated left and right drags, plain taps, and timed advances in Preview, including the partially visible phone cards.
 
+When phone slides no longer need a link, remove it from the focused wrapper in each phone variant. Extend the native swipe input over the full card, including its caption. If the carousel switches slides during a touch gesture, turn off delayed On Appear advancement in the phone variants and verify that swipe still moves to the correct adjacent slide at both ends of the cycle.
+
 To adjust gaps in a variant-based photo carousel, measure the distance between card edges at each design breakpoint. For two neighboring cards, set their center-to-center distance to half the sum of their widths plus the desired gap. Apply matching offsets on both sides in every focus variant and leave the card dimensions intact. Check that the side previews still peek into view on phone.
 
 For head-focused crops, clip the photo inside the shared card and bind native scale and vertical transform origin to numeric controls on the card instances. Store horizontal focus with the editable image. Share the same crop settings between Focused and Preview, keep the caption outside the scaled photo, and check face and hair framing on phone.
@@ -82,6 +84,14 @@ When desktop must start expanded, give the initial expanded variant its own stat
 
 On touch layouts, keep the toggle in the same position across the two variants. Move the outer strokes to the middle by one stroke height plus the gap, rotate them 45° in opposite directions, and fade the middle stroke out to form an X. For a drawer that snaps shut, keep its contents mounted and animate the clipped drawer between zero and its measured open height with the same easing in both directions. Fade the drawer surface with the height change. Disable pointer events on the closed drawer, hide it from assistive technology, and set each closed link's tab index to -1. Check both transitions at phone and tablet widths, including the longest menu label and link selection.
 
+For a sticky mobile header that flashes or pushes the page while opening, keep the shared header instance and both native variants at the closed header height. Position the drawer just below the header as an absolute layer with a solid fill. Keep drawer dimensions the same across variants and transition a small vertical offset and opacity. Keep the header row above the drawer. In the closed variant, disable drawer pointer events and hide its links from assistive technology and keyboard navigation. Test opening and closing after scrolling and verify that activating a link closes the menu in Framer Preview.
+
+For a slide without a fade, put the drawer inside a clipped native frame. Pin the drawer to the top of that frame and leave both fills opaque. Animate the clip frame from zero to the drawer’s measured height so links reveal from top to bottom. Retain a scrollable inner drawer for short viewports.
+
+If resetting a stroke’s translation to zero still leaves it offset in the rendered open variant, put each stroke at an explicit Top position in both variants. Pin the outer strokes to the same height and rotate them in opposite directions for the open X. Keep their horizontal centers fixed and verify that the rendered strokes cross at the center.
+
+Set stroke width, stroke thickness, and tap area independently. A wider icon can use the original thin strokes and vertical spacing inside a larger native button. Center both states in the same tap area and check that the enlarged button clears the logo at narrow phone widths.
+
 ## Reveal at the top of a section
 
 Use a native Appear effect with Section in View and set its viewport point to Top. Target the frame that owns the visible section background. If a fixed header offsets anchor links, use a separate landing marker so links cross the reveal point while keeping the title and fields clear of the header. After renaming a scroll target, check existing links because Framer follows the original layer to its new name. Verify the reveal from a fresh Preview and follow existing links at each breakpoint before choosing landing offsets.
@@ -90,9 +100,21 @@ Use a native Appear effect with Section in View and set its viewport point to To
 
 Select the form container in Layers and use Style → Form → Redirect to select the internal confirmation page. Keep the existing Send to destination and the submit button’s state variants. Verify that the Redirect field shows the selected page, and make the target a normal routable page before publishing. Reuse the site’s existing button component for the return link and check the page at all breakpoints. Confirm delivery and the post-submit redirect end to end only with an authorized submission test.
 
-## Shorten a shared layout’s editor canvas
+For a Phone form entrance that should stay readable and easy to tap, remove the rotation values in the Phone override and retain the existing fade and short vertical entrance if requested. Preserve the form fields, destination, and layout. Check the rendered Phone effect and the original Desktop and Tablet variants.
 
-When a layout template’s empty editor canvas is too tall, reduce the template breakpoint heights and keep the page content placeholder, surrounding stack, and inherited navigation and footer in place. Keep rendered pages sized by their content. Before and after the change, compare full-page dimensions, the footer position, and page content on an existing Home and inner route at each breakpoint.
+## Resize a shared layout’s editor canvas
+
+To resize a layout template’s editor canvas, change the template breakpoint heights. Keep the page content placeholder, surrounding stack, and inherited navigation and footer in place. Keep rendered pages sized by their content. Before and after the change, compare full-page dimensions, the footer position, and page content on an existing Home and inner route at each breakpoint.
+
+## Pin a shared header while scrolling
+
+Set the existing navigation instance in the shared layout to Sticky at Top 0. Keep it in the stack so its initial height still reserves space. Set its z-index above page content and use Clip on the containing layout where overflow must be clipped. Give linked scroll sections a top offset equal to the closed header height at their breakpoint. Preserve extra clearance already used by form or other focus targets. Check actual scroll at the middle and bottom of a long page, open and close the phone drawer while scrolled, and follow a link to an anchored section from another route.
+
+Use the destination page path and section ID together for links in shared navigation. Check the link on the page that owns the anchor and on an inner route. If an obsolete bare route produces a 404, a native redirect to Home’s plain page path lets the browser carry the original hash forward. Keep the redirect literal so CMS detail routes continue to resolve.
+
+## Align a shared header
+
+Vertically center the logo’s existing link stack and remove any asymmetric top padding left over from the old position. Check the visible artwork in text and image modes, then restore the owner’s mode. If uneven side controls shift the navigation, center the desktop and tablet links group with center anchors inside the header row. Let the rolling-label instance fill its own link wrapper and center its contents in both interaction states. Check that the visible labels align across the group and that its tap areas clear the phone CTA at the narrowest tablet width. Keep the mobile drawer’s variant and links intact.
 
 ## Recolour transparent SVG artwork with a shared style
 
@@ -183,3 +205,5 @@ Store each quote in an editable string control. Put the active quote in the stac
 For changing portraits, give the same variant action control of both the quote and the image. Bind one image control per slide and use equal image proportions so the art column stays steady. Put the active portrait in the stack and crossfade the inactive layers over the same backdrop. If Preview retains the original offset on a layer whose variant resets its translation to zero, remove the translation in all states and keep the fade.
 
 Use native Previous and Next buttons with accessible names and variant actions. Display the current position and announce the active quote in a polite live region. Verify each quote and portrait pair, wraparound in both directions, keyboard activation, and the longest quote at the narrowest breakpoint. Check counters and labels in every variant when changing the background, because text overrides can retain the old color.
+
+When a portrait is a review selector, resize the repeated outer cell and let the button fill it. Match the cell sizes and gaps across any CMS and editable fallback versions. Check that the complete row fits at the narrowest phone width and that clicking each full-size target changes both the selected ring and the shared review.

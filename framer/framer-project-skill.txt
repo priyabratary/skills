@@ -19,13 +19,17 @@ Buttons and navigation
 • For a rolling phone button, keep both number copies at the same font size, line height, and width in each breakpoint. Move them vertically by their clip height and keep the icon colour consistent when required.
 • On arrow-button hover, turn the background black and the text white. Move the arrow in its own direction. On filled submit hover, slide the colored fill out to the right to reveal white with matching text and border. Reverse on mouse leave.
 • Use the same three strokes in Closed and Open hamburger variants. Move the outer strokes to the middle by one stroke thickness plus their gap, rotate them +45° and −45°, and fade the middle stroke out. Link the icon and panel to the same state. Keep the toggle accessible and closed links out of the tab order.
+• Use Sticky at Top 0 for a shared scrolling header. Give linked sections an offset matching the header’s closed height. Vertically centre the logo links and controls and centre the desktop links group within the header row.
+• For a sliding phone drawer, keep the header height stable. Keep its contents in an opaque, clipped overlay and animate the clip height from zero to the open height. Match the easing on opening and closing.
 • Start every page with the menu and dropdowns closed. Reset a persistent header on link activation. For rolling navigation labels, clip each letter pair, stagger the upward roll left to right, reverse on leave, and keep one accessible link label.
 
 Motion, CMS and forms
 • Use Appear for layer entrances, Text for character, word or line reveals, and Layer in View for below-the-fold content. Use Scroll Transform for scroll-linked movement and keep media zoom inside a clipped frame.
 • Use native variants for rolling labels and responsive carousel autoplay. Preserve the original hit targets, manual controls, and destinations. Preview complete motion at desktop, tablet and phone widths with reduced motion and keyboard checks.
+• For a manual phone carousel, remove delayed advances on those variants. Keep full-height swipe zones clear of links when cards only change selection. Verify both directions and wraparound.
 • Bind each repeated CMS card to its own Collection List slug. Confirm that the published destination title matches the card.
 • Set Icon Color on native date and time inputs. Share the Select chevron’s colour style when the indicators should match. Verify native picker access and validation.
+• For review selectors, let each portrait button fill its tap area and verify the row at the narrowest phone width. Apply matching sizes to any CMS and editable fallback versions.
 • To recolour transparent SVG artwork, use it as an alpha mask over a frame filled with a shared colour style. Preserve the artwork’s placement and effects.
 • When a buyer requests a plan-specific CMS conversion, verify the plan limit. Use an editable native List on the primary component instance to preserve repeated content and responsive layout. Compare both sources and verify interactions before removing a superseded collection.
 
