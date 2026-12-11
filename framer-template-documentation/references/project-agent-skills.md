@@ -18,7 +18,7 @@ Use this as a starting point. Walk the actual target structure and check off eac
 | Home sections | One clear command per section | Navigation, hero, ribbon, services, testimonials, studio/about, featured posts, FAQ, visit/contact, form, footer, and any additional modules |
 | Services CMS | `/add-service`, `/edit-service-page` | Record, card data, canonical rates, detail masthead, booking CTA, related services |
 | Blog or Journal CMS | `/add-story` or `/add-article`, `/edit-blog-page` | Record, archive, feature settings, metadata, body, detail template and related items |
-| Inner pages | `/edit-inner-header`, `/edit-booking-page` when relevant | Item masthead versus shared navigation, booking or inquiry route, additional inner templates |
+| Inner pages | The installed inner masthead skill, such as `/inner-hero`, and booking guidance when relevant | Item masthead versus shared navigation, booking or inquiry route, additional inner templates |
 | New content | `/add-content-page` | Draft web page, unique path, shared layout, native first heading, approved copy and imagery, metadata |
 | Launch | `/launch-check` | Preview at the template breakpoints, test navigation and states, review sample content and destinations |
 
@@ -30,15 +30,12 @@ If the header supports logo modes, teach the branding and navigation skills to u
 
 - Add a short starter prompt, three steps for running a skill, and copyable prompt cards grouped by setup, Home, inner pages, new content and review.
 - Use the same slash command in the installed skill and copyable prompt. Each prompt should name the target, state the requested change, identify what to keep, and say how to verify the outcome.
-- Use descriptive bracketed placeholders for user inputs. A useful example is `/edit-inner-header Update the [Journal or service] masthead with my approved headline and image. Keep the shared navigation and check Desktop, Tablet and Phone.`
+- Use descriptive bracketed placeholders for user inputs. A useful example is `/inner-hero Update the [Journal or service] masthead with my approved headline and image. Keep the shared navigation and check Desktop, Tablet and Phone.`
 - If a request depends on a buyer's logo, copy, pricing, legal text or form destination, use supplied material or identify the missing details. Keep instructions grounded in the project's current native controls and the owner's scope for changes.
 - Create on-demand skills for discrete buyer tasks. Confirm coverage in Settings → Skills or by API readback. The guide should also distinguish a launch review from a publishing request.
 
-## Framer CLI techniques from the OFFCUT build
+When a template offers a fallback for a plan’s CMS limit, explain where to edit each mode in both guides. Make conversion conditional on the buyer choosing the plan and requesting the change. Document the collections to preserve and show how to verify the same visual and interactive result.
 
-Use the current generated Framer documentation for syntax and supported capabilities. When connected tools expose equivalent operations, use those.
+## Verify native skills
 
-- The Framer agent node read supports `getNodesOfTypes({types:["SkillNode"]})`. Read names and instructions before editing. Reading the site map alone can miss both documentation design pages and skills.
-- The DSL supported `+SkillNode` with name, description, instruction and on-demand trigger. For an existing skill, `SET` with description and instruction preserved its trigger. Re-sending the trigger in that update caused the command to fail in the tested project.
-- A batch can apply some operations and report errors for others. Read the result and verify the live state. Repair only the failed changes. Compare all displayed commands with the registered names and check that the stored instructions describe the present template.
-- For editor screenshots on Windows, the CLI accepted a native Buffer from `fs.readFileSync` in the asset input `{bytes, mimeType}` for `framer.uploadImages`. The cross-runtime typed array failed in the tested session. Use the currently documented uploader and copy the resulting image URLs into the guide.
+Use the connected Framer tools and the project’s current skill documentation. Read the saved skill names, instructions, and triggers directly. A sitemap may omit design pages and skills. Update matching commands in place, then read back the stored instructions and compare the registered names with the Agent Guide and Quick Start.

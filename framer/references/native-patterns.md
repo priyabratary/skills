@@ -90,6 +90,14 @@ Use a native Appear effect with Section in View and set its viewport point to To
 
 Select the form container in Layers and use Style → Form → Redirect to select the internal confirmation page. Keep the existing Send to destination and the submit button’s state variants. Verify that the Redirect field shows the selected page, and make the target a normal routable page before publishing. Reuse the site’s existing button component for the return link and check the page at all breakpoints. Confirm delivery and the post-submit redirect end to end only with an authorized submission test.
 
+## Shorten a shared layout’s editor canvas
+
+When a layout template’s empty editor canvas is too tall, reduce the template breakpoint heights and keep the page content placeholder, surrounding stack, and inherited navigation and footer in place. Keep rendered pages sized by their content. Before and after the change, compare full-page dimensions, the footer position, and page content on an existing Home and inner route at each breakpoint.
+
+## Recolour transparent SVG artwork with a shared style
+
+Use an SVG with transparent cutouts as an alpha mask on a native frame. Set the frame’s fill to the existing shared colour style, then set the mask to Contain, Centre, and No Repeat. Keep the frame’s dimensions, anchors, and effects from the source. Check the new colour and transparent cutouts at each breakpoint. Update the shared style in place for palette changes so other linked layers update together.
+
 ## Responsive footer wordmark
 
 Keep the wordmark editable and set its text size unit to Fit in the Framer Style panel. Give it the remaining width in a horizontal stack with a fixed links panel and explicit gap, or the full width in a vertical stack. Use end text alignment and let the row height fit its contents. If the wordmark should keep growing past the footer's old width cap, apply the same responsive width to the footer and social row so their right edges stay aligned. Verify both sides of the cap and the narrowest breakpoint.
@@ -149,6 +157,14 @@ For an up-right arrow, clip two identical glyphs in an icon-sized window. Move t
 Bind the hero photo and short visit facts to the service record. Keep the overview and cleaning approach in the reading column and group the scope, timing and preparation next to it. Use CMS List fields to repeat tasks, comparison pairs and FAQs. Show optional sections only when their lists contain items. Pass each FAQ item into the existing native accordion's question and answer controls. Keep related cards linked to the repeated service slug and quote buttons linked to the project's existing estimate flow. Check a populated record, a record without a comparison, and one opened FAQ in Preview.
 
 For Washora's explicitly requested homepage comparison reuse, use linked Results Comparison instances with service variants. Bind separate photos to Before and After or send one composite to the existing split-photo input. Let the CMS record choose the mode. Keep the photo caption outside the slider, reserve the existing slider's minimum height at every breakpoint, and drag the handle in Preview to confirm the reveal.
+
+Before relaxing a required field that editors cannot fill, trace its bindings on all template variants. If it only feeds hidden legacy content and a separate field supplies the visible content, make the legacy field optional. Preserve saved values and active field requirements. Preview a record before and after the schema change.
+
+## Editable fallback for a CMS collection limit
+
+Keep the active CMS until the user chooses a plan and requests a conversion. Check the current collection limit against [Framer pricing](https://www.framer.com/pricing). For a collection that can become manually edited content, create a native component with an exposed List variable. Keep the linked card or comparison interface, responsive layout, and interactions. Put the list on the primary component instance and inherit the content at smaller breakpoints. Bind the repeated children to the list items and keep each record’s text, paired images, alt text, and order together.
+
+Copy the latest records, then compare the existing and fallback layouts at each breakpoint. Check each selector and any before-and-after interaction. Keep one active source. A hidden fallback can stay ready in the template. For a requested conversion, remove a superseded collection only after its content and dependents have been verified. The template owner still chooses the site plan in Framer.
 
 ## Project galleries from a CMS collection
 

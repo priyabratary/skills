@@ -6,10 +6,11 @@
 - Reuse the Home text effect at the corresponding breakpoint when a detail page should match it. Keep the original CMS bindings. For a cover zoom, put the photo on an inset fill layer inside a clipped frame. Start around 105–110% scale and ease to the original crop over about a second. Keep the headline, contrast gradient, and frame outside that scale transform.
 - Use Layer in View for below-the-fold section headings and individual cards. Stagger items that are visible together. Keep a long article body readable throughout the reveal.
 
-## Arrow, rolling link, and filled submit hover
+## Arrow, rolling link, phone button, and filled submit hover
 
 - Keep the click target and label still. For an up-right arrow, shift the arrow right and upward inside its own track. On hover, use the reference colors or black with white text when that is the project default.
 - For a rolling label, pair each letter with a duplicate in a clipped cell. In Hover, move the original upward and bring the duplicate in from below. Stagger left to right and reverse on leave. Bind the accessible name to the full label once. If the custom label cannot be split natively, a single clipped pair can roll the whole label.
+- For a rolling phone button, keep the hit area fixed and give both label copies identical typography and width within each breakpoint. Move the outgoing and incoming rows vertically by exactly the clip height with the same easing. Bind both handset copies to the same icon style when the icon should keep its colour, and check contrast on the rest and hover fills. Test hover, leave, and re-entry in interactive Preview.
 - For a sliding form button, move the fill layer right in Hover and bring it back on leave. Keep the native Submit control, form states, focus, and action bounds.
 
 ## Sequential FAQ and expanding layouts

@@ -41,6 +41,9 @@ A Framer on-demand render is useful for checking editable guide boards. An off-p
 
 ## Theme and related documentation
 
+- Make each Quick Start screenshot part of its matching guide card. Give the screenshot fill width inside that card so added images cannot squeeze sibling text. Check title wrapping and image legibility at the smallest board width.
+- Show linked component instances in the design-system gallery for reusable elements such as buttons, cards, and FAQ rows. For full-width sections, pair a labelled preview with its editable source. Keep captions short and tell Agent to reuse actual components and section layers.
+
 - Check real site sections as well as named styles. An old guide may use a token whose value no longer matches the site's visible palette. Replace guide accents, chips, tinted panels, borders, illustrations, cover thumbnails and Quick Start accents as needed. If the owner asks to remove a color from the docs, scan both guide attributes and images.
 - Prefer existing project color styles. If the current design relies on a literal color, keep the existing style references intact and reuse that value or add a named style when it improves maintenance. Scope guide recolors to documentation and any authorized design-system examples.
 - Keep shared documentation aligned across the cover, User Guide, Agent Guide, and Quick Start. When a count is shown, derive it from the installed skills. Regenerate stale guide preview images after editing the real covers. Preserve an existing off-canvas Quick Start board that still helps buyers.

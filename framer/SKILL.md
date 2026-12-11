@@ -81,6 +81,7 @@ Build the header, footer, buttons, forms, and repeated UI as native components. 
 **One Button component.** Use one shared visual Button across the site. Put Primary, Secondary, and Submit appearances in the same family, with Default and Hover states and any needed pressed, disabled, or form states. Size with Fit Content and padding, or Fill for a full-width instance. Expose Label, optional Icon, and the appropriate action. Use one interactive target per instance. A navigation action owns a link. A submit action uses Framer’s native form submit control and its submission states. Reuse the same Form component wherever that form appears.
 
 - **Arrow button.** On hover, use a black background and white text and move the arrow in the direction it points. Reverse on leave. Keep label and target bounds stable.
+- **Phone button.** Keep the rest and hover number at the same font size, line height, and width within each breakpoint. Roll both copies by the mask height on the vertical axis, and use one shared icon color across states when the design calls for it.
 - **Filled submit.** Slide the colored fill out to the right, revealing white with matching colored text and border. Return the fill on mouse leave. Preserve keyboard activation and the native submit behavior.
 - **Navigation link.** Clip each visual letter pair, roll the original up and bring its duplicate in from below, staggered left to right. Reverse on leave. Keep one accessible link with the complete label.
 
@@ -94,7 +95,7 @@ For an existing project-wide rename, use Framer MCP when connected. Check the pr
 
 Create a native confirmation page and set the form’s On Success redirect to its route. Confirm the saved redirect at each breakpoint, and verify the return link and page layout in Preview. For a compact return link over a photo, group the label and decorative arrow in a single native link with an 8px gap and a 44px minimum target height. Keep the arrow in a fixed-size track inside the link component. In a native Hover variant, shift an up-right arrow 4px right and 4px up while the label and target stay still. Check hover on the label and mouse leave in interactive Preview.
 
-For native date and time fields, set a visible Icon Color on both inputs. Framer uses that color for its default calendar and clock icons. Keep the date and time input types and their associated labels. Check the icons on all breakpoints and confirm the fields accept and validate native browser values.
+For native date and time fields, set Icon Color on the inputs themselves. Use the same shared color style as the Select chevron when the form calls for matching indicators. Keep the date and time types and labels so the browser supplies its own controls. Check the icons, picker access, and validation with pointer, touch, and keyboard.
 
 ## Sequence a hero entrance
 
@@ -130,4 +131,4 @@ Use a short native Text Effect on section headings and a Layer in View effect on
 
 Compare rendered screenshots with the supplied Figma frame at the same viewport. Check text wraps, line heights, gutters, section edges, alignment, images and borders. Resize through desktop, tablet, phone, and between breakpoints. Try a longer label or field error and check that Fit-height content grows without clipping or horizontal scroll. Test button hover and return, keyboard activation, and three strokes → X → three strokes. Follow a menu link to a new page and use Back to check the closed state.
 
-Use the companion `framer-effects` skill for the named effect catalog, motion recipes, and playback checks. For a specific slideshow, CMS composition, sticky sequence, or existing interactive component, consult the [native Framer pattern library](references/native-patterns.md). The layout and sizing rules above govern new work.
+Use the companion `framer-effects` skill for the named effect catalog, motion recipes, and playback checks. See the [native Framer pattern library](references/native-patterns.md) for CMS layouts, plan-specific fallbacks, shared layout canvas sizing, and recolourable SVG artwork. The layout and sizing rules above govern new work.

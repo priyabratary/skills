@@ -18,7 +18,7 @@ Build documentation inside the Framer template so a buyer can make the first edi
 - Make **01 – User Guide** a manual editing guide under Pages → Design. Put a real, pointer-free Framer editor screenshot next to the instructions it explains. Cover the theme, shared layout, every Home section, CMS, inner pages, and review steps. Read [Framer guide layout and screenshots](references/framer-guides.md).
 - Make **02 – Customize with Agent** a prompt library under Pages → Design. Register the commands as native Framer project skills and include a copyable example for each. Read [Native project skills and coverage](references/project-agent-skills.md).
 - Refresh the template's Quick Start board and design-system documentation when they repeat guide titles, skill lists, counts, palettes, or screenshots. Use the same actual project state in every deliverable.
-- For OFFCUT or a comparable salon template, use [the OFFCUT worked example](references/offcut-example.md) for the earlier implementation, command coverage, and project-specific decisions.
+- For a comparable service business template, use [the Outcut worked example](references/offcut-example.md) for command coverage, visual references, and a plan-specific CMS fallback.
 
 ## Verify the handoff
 
