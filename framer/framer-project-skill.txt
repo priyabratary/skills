@@ -27,6 +27,8 @@ Motion, CMS and forms
 • Use Appear for layer entrances, Text for character, word or line reveals, and Layer in View for below-the-fold content. Use Scroll Transform for scroll-linked movement and keep media zoom inside a clipped frame.
 • Use native variants for rolling labels and responsive carousel autoplay. Preserve the original hit targets, manual controls, and destinations. Preview complete motion at desktop, tablet and phone widths with reduced motion and keyboard checks.
 • For a manual phone carousel, remove delayed advances on those variants. Keep full-height swipe zones clear of links when cards only change selection. Verify both directions and wraparound.
+• When assembling pages, reference permanent source sections and linked components. Recheck Fill widths, breakpoint variants and local interaction targets after moving layers or removing a test draft.
+• For native before-and-after tabs, use one linked instance at Fill width and Fit Content height. Use Fit Image height on each split photo. Keep mobile taps in mobile variants, let tabs wrap and check that the linked action stays visible below them in every state.
 • Bind each repeated CMS card to its own Collection List slug. Confirm that the published destination title matches the card.
 • Set Icon Color on native date and time inputs. Share the Select chevron’s colour style when the indicators should match. Verify native picker access and validation.
 • For review selectors, let each portrait button fill its tap area and verify the row at the narrowest phone width. Apply matching sizes to any CMS and editable fallback versions.

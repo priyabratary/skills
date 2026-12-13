@@ -127,6 +127,12 @@ Use a native item component with Text and Image variants and two content control
 
 Use a short native Text Effect on section headings and a Layer in View effect on each card. Let cards near each other start slightly apart and finish at full opacity. Time each card from its own viewport entry on mobile. Remove overlapping entrance effects on parent groups so the same content does not fade twice. Check a fresh Preview load at each breakpoint.
 
+## Reuse sections on new pages
+
+Point project skills to the linked component and its permanent source section. Verify those references when a temporary draft is removed. After copying a section, check the final parent widths, breakpoint variants, local interaction targets and button destinations.
+
+For [native before-and-after photo tabs](references/native-patterns.md#responsive-native-before-and-after-photo-tabs), use Fill width and Fit Content height on the instance. Size the split photo with Fit Image so both halves stay visible. Check every mobile state for the selected tab and the action below it.
+
 ## Verify in Framer Preview
 
 Compare rendered screenshots with the supplied Figma frame at the same viewport. Check text wraps, line heights, gutters, section edges, alignment, images and borders. Resize through desktop, tablet, phone, and between breakpoints. Try a longer label or field error and check that Fit-height content grows without clipping or horizontal scroll. Test button hover and return, keyboard activation, and three strokes → X → three strokes. Follow a menu link to a new page and use Back to check the closed state.

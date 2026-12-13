@@ -62,6 +62,15 @@ For individually editable cards in a sticky sequence, keep each card as a separa
 
 An invisible, higher-stacked heading track can intercept Framer canvas selection even when its Pointer setting is None. Lock the heading track in Layers to keep its published layout and sticky movement. On Mac, Command-click a card and double-click if Framer selects its scroll row. Verify each card reaches its own component inspector before treating canvas selection as fixed.
 
+## Responsive native before-and-after photo tabs
+
+Use one linked instance for a tabbed comparison with a single split photo per subject. Preserve any existing draggable comparison on its original page. For a new native tabbed section, tell visitors to choose a subject. Keep the heading, motion, gutters and shared colour styles from the source section.
+
+- **Sizing.** Use Fill width (`1fr`) and Fit Content height (`auto`) through the section, inner stack and instance. Keep the maximum width on the inner stack. In every variant, leave the photo in flow with Fill width and Fit Image height (`fit-image`). Clip the corners and pin the two labels inside the top corners. A fixed-height cover crop can cut away the outer half of each photo on a narrow screen.
+- **States.** Bind both layouts to the same split image for each subject. Select the matching mobile variant on Phone. Check every tab’s destination from every state, including the selected tab. A mobile tap that points to a desktop variant can restore the wide layout on the first interaction.
+- **Action.** Give the tabs room to wrap. Stack the linked button below them on Phone. Bind its link in every variant and set the actual destination on the page instance. Check visibility overrides, label contrast and the button’s hover and return.
+- **Verification.** Render an instance inside its real section at desktop, tablet and narrow phone widths. For example, a 320 px viewport with 20 px gutters leaves 280 px for an 1800 × 1005 image, which should be about 156 px tall. Check the outer edges, both labels, one active tab, the action and the next section. Keep these dimensions as a test case and let the photo determine its height.
+
 ## CMS detail heroes and checklists
 
 Bind a detail hero to the same image field the homepage card uses. Use a native stack to keep the date and headline aligned to the article’s hero edge, with a maximum headline width and room for the article panel to overlap the photograph. When the hero needs a different headline from its card, use an optional CMS field and fall back to the item’s Title when it is empty.
@@ -71,6 +80,8 @@ For a split service hero, keep the menu description in its own CMS field and use
 Bind a repeating native frame to the CMS List field and bind the text inside each row to that row’s value. Use a native Feather Check icon inside the badge when the design calls for it. Hide the decorative icon from assistive technology because the adjacent label supplies the meaning. Preview different CMS items and check the longest labels on tablet and phone.
 
 For stacked service cards, place the primary link directly after the heading and keep it visible from the first paint. Remove delayed, replaying Appear effects on the action and its ancestors. Measure the sticky inset against the shared header and test the viewport where the next card overlaps. Preserve the last card’s release and the card’s linked button. Route each action to the matching CMS slug and keep booking on the detail page. Use native CMS List fields for per-service tasks and other repeatable content, then verify the saved rows in the CMS and the rendered detail page.
+
+If a copied sticky card collapses to a narrow column, inspect its positioning wrapper as well as the linked card. If Framer rejects Fill on the sticky wrapper, set it to Relative, apply Fill width and Fit Content height, then restore Sticky and its top offset in a separate edit. Recheck scroll targets on the destination page after reordering or removing cards. Keep the final card free to release into the next section.
 
 If a pinned card keeps moving upward, inspect Scroll → Transform on its sticky wrapper. Use the same native Sticky Top for the pinned cards at each breakpoint. Clear negative Y offsets in the successive Scroll Transform endpoints while keeping the existing scale changes and section triggers. Check replica overrides and scroll far enough in Preview to see the next card overlap and the final card release into the following section.
 
