@@ -39,3 +39,9 @@ When a template offers a fallback for a plan’s CMS limit, explain where to edi
 ## Verify native skills
 
 Use the connected Framer tools and the project’s current skill documentation. Read the saved skill names, instructions, and triggers directly. A sitemap may omit design pages and skills. Update matching commands in place, then read back the stored instructions and compare the registered names with the Agent Guide and Quick Start.
+
+## Test a combined buyer prompt
+
+When requested, test in a separate draft or disposable project copy. A draft page alone can still share site-wide styles. Record the original logo variants, colors and text first. Combine a brand change with a new page using only installed commands. Verify the announcement, header, footer and new page all reflect the requested brand. Check that a service-style hero uses the source alignment, stacked cards fill their parent, and the comparison section keeps both photos aligned through resizing. Test desktop, tablet and phone. Restore temporary changes after testing and verify the original brand again.
+
+Use the test result to improve the relevant command and example. A prompt appearing in the guide is not evidence that the resulting layout works. Mark examples as untested when the full workflow could not be run.

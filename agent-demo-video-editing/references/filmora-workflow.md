@@ -52,3 +52,7 @@ python3 scripts/check_intro.py "original.wfp" "revision.wfp" --intro-end 3.1
 The check compares project duration and format, audio clip timing throughout, and video clip timing after the boundary. It also checks local media paths. It cannot verify the rendered effects, sound level or visible content. For a deliberate duration change or another project format, use the editor checks instead.
 
 Play from frame zero and listen for the complete first phrase. Check the title during motion, its settled position and the first homepage frame. If the counter sticks or the same sound repeats at different playhead positions, compare the source audio and clip in-point before trimming anything. Reopen the saved revision when safe. Leave active exports and unsaved work undisturbed. If a render already exists, check its actual first and last frames, speech and runtime separately from the editable timeline.
+
+## Marketplace walkthrough handoff
+
+When a listing will feature the walkthrough, check that the skills and sample prompt shown in the recording match the installed buyer commands. Distinguish the original template from the personalized example in the voiceover. Give the listing writer the verified public walkthrough URL if available, plus the demonstrated commands and outcome. Keep the site preview URL separate. A local project or video file does not establish a public link. Use `framer-marketplace-listing` for requested listing edits when available.

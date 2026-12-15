@@ -7,6 +7,8 @@ description: Build and review native Framer websites against Figma designs using
 
 Use Framer’s canvas, Stacks, Grids, Text Styles, components, variants, forms, and built-in interactions. Keep the implementation native throughout. Exclude custom code, code components, code overrides, injected CSS or JavaScript, and embedded substitutes for native interactions.
 
+For template handoff, use `framer-template-documentation` for editor guides and `framer-marketplace-listing` for public listing copy when available. Keep the same verified command names across both. A request to update documentation alone leaves the website and its interactions unchanged.
+
 ## Start from the design
 
 When the user supplies Figma, inspect the actual frame at its design viewport. Record the content edges, column widths, text styles, line breaks, spacing, image crops, and component states. Match that frame. Use the defaults below for new designs, unspecified breakpoints, or an explicit request to change spacing. Preserve existing native components and variant connections when editing a site.

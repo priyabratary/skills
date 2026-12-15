@@ -20,9 +20,15 @@ Build documentation inside the Framer template so a buyer can make the first edi
 - Refresh the template's Quick Start board and design-system documentation when they repeat guide titles, skill lists, counts, palettes, or screenshots. Use the same actual project state in every deliverable.
 - For a comparable service business template, use [the Outcut worked example](references/offcut-example.md) for command coverage, visual references, and a plan-specific CMS fallback.
 
+## Keep the guides and listing consistent
+
+Keep a compact Quick Start board beside Home on the editor canvas. Point buyers to the full illustrated User Guide and the Agent prompt library by their actual page names. Keep the board outside published breakpoints. When moving a long board, verify that its screenshots and instructions are present in the destination before replacing it with the shorter version.
+
+For each custom command, record the exact slug, the buyer action, one prompt and the visible result. Reuse this inventory for any requested Marketplace work with `framer-marketplace-listing`. Count buyer-facing project commands once. Exclude automatic defaults and system tools. If the listing is outside the request, report discrepancies without editing it.
+
 ## Verify the handoff
 
 - Read back the Framer guide nodes and saved project skills. Match every displayed slash command to an installed command and verify the coverage map against the actual template.
 - Render sample guide sections. Inspect legibility, contrast, screenshot framing, captions, and the absence of the mouse pointer. Check all captured images for sensitive or unrelated UI.
-- For documentation-only work, verify the site's content and responsive behavior are preserved. Apply template edits natively and ask the owner before adding or changing custom site code. Keep guide changes in the editor unless the user requests publication.
+- For documentation-only work, verify the site's content and responsive behavior are preserved. Use native Framer layers, components, variants and interactions only. Keep guide changes in the editor unless the user requests publication.
 - Give links to the guides and summarize the coverage. Report any capture, registration, or verification that remains incomplete.

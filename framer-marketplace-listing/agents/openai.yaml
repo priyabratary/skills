@@ -1,0 +1,4 @@
+interface:
+  display_name: "Framer Marketplace Listing"
+  short_description: "Write listing copy and check Agent skills"
+  default_prompt: "Use $framer-marketplace-listing to prepare my template description and verify the Agent skill rows."
