@@ -13,6 +13,8 @@ For template handoff, use `framer-template-documentation` for editor guides and 
 
 When the user supplies Figma, inspect the actual frame at its design viewport. Record the content edges, column widths, text styles, line breaks, spacing, image crops, and component states. Match that frame. Use the defaults below for new designs, unspecified breakpoints, or an explicit request to change spacing. Preserve existing native components and variant connections when editing a site.
 
+Define shared Color and Text Styles before building sections. Respect the project’s palette limit and reuse its shades in every state. When the brief calls for stock only, keep the approved photographs. Check the compressed image at its largest rendered crop and hover scale. Replace a soft source with a sharper original before compressing it again.
+
 ## Use Fit and Fill
 
 Build the page as a vertical Stack. Put each major section in flow, with a Fill-width, Fit Content-height root. Inside it, center a Fill-width content Stack with a Max Width taken from the reference. This keeps the content edges aligned as the viewport grows. Size page layout, cards, controls, and text with Fit and Fill throughout.
@@ -82,12 +84,17 @@ Build the header, footer, buttons, forms, and repeated UI as native components. 
 
 **One Button component.** Use one shared visual Button across the site. Put Primary, Secondary, and Submit appearances in the same family, with Default and Hover states and any needed pressed, disabled, or form states. Size with Fit Content and padding, or Fill for a full-width instance. Expose Label, optional Icon, and the appropriate action. Use one interactive target per instance. A navigation action owns a link. A submit action uses Framer’s native form submit control and its submission states. Reuse the same Form component wherever that form appears.
 
-- **Arrow button.** On hover, use a black background and white text and move the arrow in the direction it points. Reverse on leave. Keep label and target bounds stable.
+- **Arrow button.** Keep the label still. Clip two matching arrows in one icon window. Move the original out in its pointing direction as its replacement enters from the opposite side. Reveal black with white text on hover unless a reference specifies other colors. Reverse on leave.
+- **Sliding fill.** Move a full-size background layer one button width to the right. Use [the same motion across button variants](references/native-patterns.md#shared-button-with-a-sliding-fill) and preserve the existing form’s submit instance and feedback states.
 - **Phone button.** Keep the rest and hover number at the same font size, line height, and width within each breakpoint. Roll both copies by the mask height on the vertical axis, and use one shared icon color across states when the design calls for it.
 - **Filled submit.** Slide the colored fill out to the right, revealing white with matching colored text and border. Return the fill on mouse leave. Preserve keyboard activation and the native submit behavior.
 - **Navigation link.** Clip each visual letter pair, roll the original up and bring its duplicate in from below, staggered left to right. Reverse on leave. Keep one accessible link with the complete label.
 
 **Three-line hamburger to X.** Put three strokes in a compact vertical Stack inside the header’s toggle. Create Closed and Open variants with the same three layers. In Open, translate the top stroke down and the bottom stroke up by one stroke thickness plus the gap. Rotate them +45° and −45° about their centers and fade the middle stroke to zero. Reverse the transition on close. Bind the icon and menu panel to the same state. Keep the toggle in place, label its action, and provide a visible keyboard focus state. Closed links must leave the tab order. Set Closed as the initial state on every route. When a link is activated, reset the shared header and any dropdown before following the destination, including with a persistent header.
+
+### Keep photo steps responsive
+
+Use [responsive photo steps](references/native-patterns.md#responsive-photo-steps-and-cms-links) when several rows control one photo. Keep Mouse Enter, Tap and Mouse Leave in the active breakpoint’s variant group. Test consecutive rows on both wide and compact layouts.
 
 ## Rename a project brand
 
@@ -95,7 +102,7 @@ For an existing project-wide rename, use Framer MCP when connected. Check the pr
 
 ## Form confirmation pages
 
-Create a native confirmation page and set the form’s On Success redirect to its route. Confirm the saved redirect at each breakpoint, and verify the return link and page layout in Preview. For a compact return link over a photo, group the label and decorative arrow in a single native link with an 8px gap and a 44px minimum target height. Keep the arrow in a fixed-size track inside the link component. In a native Hover variant, shift an up-right arrow 4px right and 4px up while the label and target stay still. Check hover on the label and mouse leave in interactive Preview.
+Create a native confirmation page and set the form’s On Success redirect to its route. Confirm the saved redirect at each breakpoint, and verify the return link and page layout in Preview. For a compact return link over a photo, group the label and decorative arrow in a single native link with an 8px gap and a 44px minimum target height. Keep the arrow in a fixed-size track inside the link component. Use the shared directional arrow motion. If the reference calls for a short nudge, move the arrow 4 px along each axis. Check hover on the label and mouse leave in interactive Preview.
 
 For native date and time fields, set Icon Color on the inputs themselves. Use the same shared color style as the Select chevron when the form calls for matching indicators. Keep the date and time types and labels so the browser supplies its own controls. Check the icons, picker access, and validation with pointer, touch, and keyboard.
 
@@ -120,6 +127,16 @@ Expose editable content as native variables on the existing header or footer com
 ## Link repeated CMS cards to their detail pages
 
 On the repeated card wrapper, use the CMS detail page and bind the slug from the Collection List that supplies the card's title and image. On a detail page, keep the current item's slug for the exclusion filter and use each related card's own list slug for its link. Verify the resolved URLs on the archive, featured cards, and related cards. On the published site, click the card action and confirm that the destination title matches the card.
+
+For [paired CMS rows and photos](references/native-patterns.md#responsive-photo-steps-and-cms-links), keep the source, order, filters and offset in sync. For a curated Next card, bind the title, image and slug through the same reference to another record. Check the final link in the sequence.
+
+## Zoom a CMS photo inside a card
+
+Use a [shared clipped photo component](references/native-patterns.md#zoom-and-rolling-arrow-on-linked-cms-cards). Bind the CMS photo on the instance and scale only the inner image on Hover. Keep the caption, corners, frame size and linked destination stable.
+
+## Loop a photo strip continuously
+
+Use a native Ticker for continuous motion. Use a Carousel for distinct slides with pauses. For a [full-width photo ticker](references/native-patterns.md#full-width-photo-ticker), remove the side padding and maximum width locally. Preserve the site's content limit elsewhere. Verify the loop and drag behavior in Preview.
 
 ## Offer text or a logo in a ticker
 

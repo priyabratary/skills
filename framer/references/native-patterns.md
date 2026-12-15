@@ -54,6 +54,14 @@ Keep each article in its own native Collection List when the component needs to 
 
 For a masked Appear effect inside an overflow-clipped wrapper, leave some of the translated layer inside the wrapper and set its initial opacity to zero. A fully translated layer can remain outside the observed area indefinitely. Check the entrance in Preview after reloading. Check hover across multiple cards and place persistent links clear of each expanded state.
 
+## Responsive photo steps and CMS links
+
+Use this pattern for a fixed set of featured rows that switch a separate photo. For manually edited sections expose text and image properties. For CMS content use one single-item list per row and another for its photo. Both lists in a pair need the same source, filters, sort order and offset. Bind each row’s link to its own item slug. Check that there are enough entries for every offset and keep the full directory independent of the featured limit.
+
+Build one set of states for the wide layout and another for the compact layout. Give every row an explicit target in its own set, including the first row. Check inherited Mouse Enter, Tap and Mouse Leave actions. A compact layout can look correct until a desktop action switches it to a wide state. Reserve space for the image with an aspect ratio. Keep decorative overlays clear of the row links.
+
+For an editable Next card, use a reference to another item in the same collection. Bind its title, photo and destination slug through that reference. Decide how the sequence ends and check for an empty reference or a self-link. Reopen Preview if it still shows the previous routes. Test two consecutive rows and pointer exit, confirm that the photo fills its column without a height jump, then follow links from Home, the directory and a detail page. Check the destination heading and page title.
+
 ## Hover on overlapping sticky cards
 
 Keep hover transforms on nested artwork and decorative layers inside the card component. Use hover variants with identical card geometry and separate static variants for touch breakpoints. If full-width sticky positioning rows overlap, set pointer events to None on the positioning rows and restore Auto on the card instances so the rows’ empty spacer areas pass pointer events through. Check hover on every card in Preview at a scroll position where the rows overlap.
@@ -167,6 +175,20 @@ Clip two copies of the label in a fixed-height frame. Move the resting copy up p
 
 When a button sits inside a shared mobile menu, expose a native activation event alongside its Destination. Bind the event on the open-menu instance to the menu’s Closed variant so the link can navigate while resetting the persistent header. Check both hover endpoints, keyboard focus and activation, and arrival with the phone menu closed in Framer Preview.
 
+## Shared button with a sliding fill
+
+Keep Primary, Secondary, Large, Submit and directional controls as appearances of one native Button when they share a design. For a working form, build on its existing Submit source and preserve its pending, success and error bindings. Keep one accessible action per instance. A card link owns its destination, a carousel control owns its slide action and the form owns submission.
+
+Clip the button. Put a full-size moving surface behind the in-flow label and icon. Set the stationary background to the hover color. Move the surface’s horizontal center from 50% to 150% to clear the exact width of both Fit and Fill instances. Keep the border on the stationary frame. For a dark submit button, reveal a white surface with dark text, arrow and border.
+
+For a 20 px northeast arrow, animate the outgoing glyph from (0, 0) to (20, −20) and the incoming glyph from (−20, 20) to (0, 0). Use one icon width horizontally for left and right controls. Match travel to the actual icon size. A 0.36 s tween with easing (0.22, 0.7, 0.24, 1) worked for the fill and both glyphs. Pair each appearance with its own native Hover gesture. Test pointer exit and quick re-entry, a long label, a full-row submit button and both carousel directions.
+
+## Full-width photo ticker
+
+Use a clipped horizontal Stack with Fill width, Fit height, start distribution and bottom alignment for staggered photos. Apply a native Ticker and clear the previous Carousel effect. Keep each photo’s crop and the gap for its breakpoint. For uninterrupted movement under the pointer, a velocity of 48 and hover speed of 100% worked in Preview. Enable dragging when visitors should be able to browse the strip.
+
+For edge-to-edge playback, remove the ticker’s maximum width and the enclosing section’s horizontal padding at every breakpoint. Keep vertical padding intact. If the design starts partway through the first photo, widen its crop by the removed left inset, up to the source frame width, keeping its right edge anchored. This preserves the starting positions of the other photos. Check that the ticker begins at x = 0, spans the viewport and creates no page-level horizontal scroll. Watch the last photo join the first and verify that autoplay resumes after a drag.
+
 ## Looping service ribbons
 
 Apply Framer’s native Ticker effect to a full-width horizontal stack with start distribution, a fixed gap, and clipped overflow. Use one sequence with a separator before each label. Framer repeats the sequence, so use a single separator at the join. Size the gaps and separators for each breakpoint while keeping the existing ribbon height. Set hover speed to 0% when the ribbon should pause under the pointer.
@@ -182,6 +204,8 @@ Keep one CMS link around the row. Give the arrow a visible outline at rest, fill
 ## Zoom and rolling arrow on linked CMS cards
 
 Keep one accessible CMS link around the card and give each responsive base variant its own native Hover gesture. Place the bound photo inside an overflow-clipped frame and scale only the inner photo. Keep the outer frame, crop, text, and card dimensions stable through the gesture.
+
+For photo-only hover, use a shared native component with a clipped, centered Stack in Default and Hover. Set the instance and inner photo to Fill on both axes inside the existing aspect-ratio frame. Bind the image property to the original CMS field on each instance, including related records. Remove any superseded dimming effect. A scale change from 1 to 1.06 over 0.5 s gives a subtle zoom. Check the original crop on leave, a second CMS record, and the linked page after clicking the image.
 
 For an up-right arrow, clip two identical glyphs in an icon-sized window. Move the resting glyph up and right, and bring the incoming glyph from below and left by the same distance. Animate the pins on the frame wrappers and travel at least the width of the clip to hide the incoming glyph completely at rest. Verify pointer entry, card boundaries, and the story link in Framer Preview.
 

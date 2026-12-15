@@ -17,18 +17,18 @@ Match the supplied motion reference and preserve the existing layout, components
 | **Scroll Transform** | Map scroll progress to position, scale, rotation, or opacity. Check both ends of the scrub range and the resting state when the visitor stops scrolling. |
 | **Scroll Speed (Parallax)** | Move a layer at a different speed from page scroll. Clip photo movement within its frame and check the full range for exposed edges. |
 | **Scroll Variant** | Switch component states according to direction, visibility, or a named section. Verify each section target and test moving backward through the sequence. |
-| **Hover** | Apply pointer feedback to a layer. Keep the hit area stable and provide any essential feedback on focus or touch. |
+| **Hover** | Keep the target still and animate its contents. Use a clipped inner photo for zoom or paired arrows for a directional slide. Preserve essential feedback on focus and touch. |
 | **Press** | Give immediate pointer-down or touch feedback. Keep the action and its target in place through release. |
 | **Drag** | Constrain a draggable item to its intended area. Choose momentum and snap-back deliberately, and provide another way to act if dragging is essential. |
 | **Loop** | Repeat decorative motion. Check the seam, repeat delay, offscreen behavior, and reduced motion. Keep reading and interaction comfortable. |
 | **Page Effects** | Animate navigation between pages. Use the Home breakpoint for All Pages effects. Verify direct arrival, link navigation, and Back. |
 | **Flow Effect** | Animate size and position changes in a layout. Use the containing stack for an accordion and keep surrounding items in document flow. |
-| **Ticker** | Move a repeated sequence continuously. Check consistent spacing at the seam, edge fades, and its behavior at the narrowest width. |
+| **Ticker** | Loop a photo strip or ribbon continuously. Check the seam, hover speed, drag recovery and edge clipping at the narrowest width. |
 | **Carousel** | Move between items with scrolling, snapping, or controls. Verify each destination and manual control. For autoplay, also check the return from the last item to the first. |
 | **Lightbox** | Open media in an enlarged overlay. Check its background, close control, Escape, and focus return. |
 | **Component variant transitions** | Coordinate several layers or states with a native interaction. Keep corresponding layers aligned between variants and verify every route into and out of each state. |
 
-Read [motion recipes](references/recipes.md) for staggered entrances, cover zooms, arrow, rolling navigation and phone button hover, sliding drawers, accordions, ticker items, and variant carousels. Check current controls against [Framer Academy’s animation overview](https://www.framer.com/academy/lessons/framer-animations-overview) and the [animation lessons](https://www.framer.com/academy/topics/animations).
+Read [motion recipes](references/recipes.md) for entrances, clipped photo zooms, responsive photo steps, sliding fills and arrows, rolling labels, drawers, accordions, full-width tickers and variant carousels. Check current controls against [Framer Academy’s animation overview](https://www.framer.com/academy/lessons/framer-animations-overview) and the [animation lessons](https://www.framer.com/academy/topics/animations).
 
 ## Verify motion
 
