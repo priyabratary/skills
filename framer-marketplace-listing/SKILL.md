@@ -1,9 +1,11 @@
 ---
 name: framer-marketplace-listing
-description: Write or update Framer Marketplace template descriptions, Agent tab skill names and short descriptions, demo links and buyer prompts. Use for listing copy or editing an existing Marketplace form in Chrome.
+description: Write or update Framer Marketplace template descriptions, Agent tab skill names and short descriptions, demo links and buyer prompts. Use for template listing copy or editing the template composer in Chrome.
 ---
 
 # Document a Framer Agent Template for Marketplace
+
+Check the listing type first. For a standalone component, use `framer-component` when available. Verify the exact asset URL, public demo and pricing. Keep the template Agent inventory below specific to templates.
 
 Work on the requested listing fields. For guides inside the editor, use `framer-template-documentation` when available. A listing edit leaves the underlying website, project skills, video and unrelated listing settings intact.
 

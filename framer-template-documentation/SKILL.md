@@ -7,6 +7,8 @@ description: Create or update Framer template documentation, illustrated User Gu
 
 Build documentation inside the Framer template so a buyer can make the first edit and find instructions for every supported customization.
 
+For standalone component installation instructions, use `framer-component` when available. For a template with a shared effect, document where the instance lives, its device settings and how to disable it without adding a duplicate on each page.
+
 ## Inspect the template
 
 1. Identify the destination project and any reference templates named by the user. Use the connected Framer tools or current Framer CLI workflow. Read project pages, breakpoints, shared layouts, components, CMS fields, existing documentation, and native project skills.
@@ -28,6 +30,7 @@ For each custom command, record the exact slug, the buyer action, one prompt and
 
 ## Verify the handoff
 
+- Check guide screenshots and instructions against Desktop, Tablet and Mobile. Include the open and scrolled menu states when relevant. For CMS comparisons, show where to replace both images and describe the empty state. Clearly label stock examples.
 - Read back the Framer guide nodes and saved project skills. Match every displayed slash command to an installed command and verify the coverage map against the actual template.
 - Render sample guide sections. Inspect legibility, contrast, screenshot framing, captions, and the absence of the mouse pointer. Check all captured images for sensitive or unrelated UI.
 - For documentation-only work, verify the site's content and responsive behavior are preserved. Use native Framer layers, components, variants and interactions only. Keep guide changes in the editor unless the user requests publication.

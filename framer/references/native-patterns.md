@@ -133,7 +133,7 @@ Use the destination page path and section ID together for links in shared naviga
 
 ## Align a shared header
 
-Vertically center the logo’s existing link stack and remove any asymmetric top padding left over from the old position. Check the visible artwork in text and image modes, then restore the owner’s mode. If uneven side controls shift the navigation, center the desktop and tablet links group with center anchors inside the header row. Let the rolling-label instance fill its own link wrapper and center its contents in both interaction states. Check that the visible labels align across the group and that its tap areas clear the phone CTA at the narrowest tablet width. Keep the mobile drawer’s variant and links intact.
+Vertically center the logo’s existing link stack and remove any asymmetric top padding left over from the old position. Check the visible artwork in text and image modes, then restore the owner’s mode. For centered links, use equal Fill stacks on either side of the link group. Size both minimums for the wider action group. Where the existing header uses center anchors, keep them if the controls still clear the links. Check the link group midpoint against the viewport in both the resting and scrolled variants. Let the rolling-label instance fill its own link wrapper and center its contents in both interaction states. Check that the visible labels align across the group and that its tap areas clear the phone CTA at the narrowest tablet width. Keep the mobile drawer’s variant and links intact.
 
 ## Recolour transparent SVG artwork with a shared style
 
@@ -222,6 +222,14 @@ Before relaxing a required field that editors cannot fill, trace its bindings on
 Keep the active CMS until the user chooses a plan and requests a conversion. Check the current collection limit against [Framer pricing](https://www.framer.com/pricing). For a collection that can become manually edited content, create a native component with an exposed List variable. Keep the linked card or comparison interface, responsive layout, and interactions. Put the list on the primary component instance and inherit the content at smaller breakpoints. Bind the repeated children to the list items and keep each record’s text, paired images, alt text, and order together.
 
 Copy the latest records, then compare the existing and fallback layouts at each breakpoint. Check each selector and any before-and-after interaction. Keep one active source. A hidden fallback can stay ready in the template. For a requested conversion, remove a superseded collection only after its content and dependents have been verified. The template owner still chooses the site plan in Framer.
+
+## Before and after on a project page
+
+Keep the Before and After images, alt text and captions on the same CMS record. Reuse the service template’s reading width, header, shared booking form and footer when requested. Preserve project-specific headings and links. A finished photo alone can remain in the gallery. Hide the comparison wrapper, including its padding and controls, if either required image is missing.
+
+Use the project's native comparison or labeled panels. Preserve an explicitly authorized external slider only within its approved scope. For matched photos, align the camera angle, crop and focal point at each size. Mark approved stock examples visibly beside the images so unrelated photos cannot be mistaken for a documented result.
+
+Check two different records, a missing image, an unusually long caption and the next-project link. Test any draggable handle at both ends, vertical scrolling on touch and access to both views by keyboard.
 
 ## Project galleries from a CMS collection
 

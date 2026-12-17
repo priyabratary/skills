@@ -1,6 +1,8 @@
 Build websites with Framer’s native canvas, Stacks, Grids, Text Styles, components, variants, forms, and interactions. Use this skill when creating a page, implementing Figma, or reviewing an existing Framer layout.
 
 Layout
+• Use only Desktop, Tablet and Mobile for pages and layout templates. Start at 1200, 810 and 390 px. Never add a fourth breakpoint. Resize Desktop in Preview to check a wider Figma design.
+• Keep a site-wide fixed menu in one shared layout template. Give anchored sections the closed header height as their scroll margin and check the menu resets after a link.
 • When Figma is supplied, inspect its frame at the design viewport. Match layout, line breaks, typography, image crops, borders, and alignment. Use the defaults below for new work or when the user requests a spacing change.
 • Make sections and cards Fill width and Fit Content height. Use a centered Fill-width container with the reference Max Width. Keep long text Fill width and Fit Content height. Use Fit Content and padding for inline controls, Fill for full-row controls, and Fill plus an aspect ratio for media. Wrap or stack columns on smaller screens. Keep fixed width and height off layout layers.
 • Keep content in flow. Reserve Absolute for an actual overlap, such as a photo badge or an animated fill inside a button. The in-flow content or aspect ratio sizes its parent. Build editorial empty columns as Grid tracks.
@@ -19,12 +21,12 @@ Buttons and navigation
 • For a rolling phone button, keep both number copies at the same font size, line height, and width in each breakpoint. Move them vertically by their clip height and keep the icon colour consistent when required.
 • On Hover reveal black with white text. Clip two matching arrows in one window. Move one out in its pointing direction as the other enters from the opposite edge. Slide the full-size fill’s horizontal center from 50% to 150% behind the label. For Submit reveal white with matching colored text and border. Use one timing across variants and reverse on leave.
 • Use the same three strokes in Closed and Open hamburger variants. Move the outer strokes to the middle by one stroke thickness plus their gap, rotate them +45° and −45°, and fade the middle stroke out. Link the icon and panel to the same state. Keep the toggle accessible and closed links out of the tab order.
-• Use Sticky at Top 0 for a shared scrolling header. Give linked sections an offset matching the header’s closed height. Vertically centre the logo links and controls and centre the desktop links group within the header row.
+• For an in-flow header use Sticky at Top 0. Center desktop links between equal Fill sides sized for the wider group. For edge-to-edge drawers put gutters inside the panel. Check both scroll states.
 • For a sliding phone drawer, keep the header height stable. Keep its contents in an opaque, clipped overlay and animate the clip height from zero to the open height. Match the easing on opening and closing.
 • Start every page with the menu and dropdowns closed. Reset a persistent header on link activation. For rolling navigation labels, clip each letter pair, stagger the upward roll left to right, reverse on leave, and keep one accessible link label.
 
 Motion, CMS and forms
-• Use Appear for layer entrances, Text for character, word or line reveals, and Layer in View for below-the-fold content. Use Scroll Transform for scroll-linked movement and keep media zoom inside a clipped frame.
+• Use Appear for entrances, Text for word or line reveals and Scroll Transform for scroll-linked movement. Trigger reveals from visible frames. For a rising footer photo, watch the stationary footer. Clip media zoom.
 • Use native variants for rolling labels and responsive carousel autoplay. Preserve the original hit targets, manual controls, and destinations. Preview complete motion at desktop, tablet and phone widths with reduced motion and keyboard checks.
 • For a manual phone carousel, remove delayed advances on those variants. Keep full-height swipe zones clear of links when cards only change selection. Verify both directions and wraparound.
 • When assembling pages, reference permanent source sections and linked components. Recheck Fill widths, breakpoint variants and local interaction targets after moving layers or removing a test draft.

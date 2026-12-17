@@ -6,6 +6,17 @@
 - Reuse the Home text effect at the corresponding breakpoint when a detail page should match it. Keep the original CMS bindings. For a cover zoom, put the photo on an inset fill layer inside a clipped frame. Start around 105–110% scale and ease to the original crop over about a second. Keep the headline, contrast gradient, and frame outside that scale transform.
 - Use Layer in View for below-the-fold section headings and individual cards. Stagger items that are visible together. Keep a long article body readable throughout the reveal.
 
+## Layered entrances and late reveals
+
+- For a subject entering in front of a wordmark, inspect the background with the subject hidden. Use a clean background, a separate wordmark and a masked foreground. If a roofline must stay still, isolate that edge from the moving figure. Replay the requested order on a fresh load and compare the last frame with the source.
+- When an entrance appears too late, check the trigger layer’s resting bounds, ancestor clipping and inherited delays. Trigger from a stationary frame as it enters the viewport. Reduce travel or remove a second parent entrance before adjusting stagger. Check a short viewport, a direct anchor and a slow scroll.
+- For a footer image rising from below the viewport, use a Scroll Variant triggered by the visible footer. Move only the clipped image into its final position. Keep the heading and action stationary. Check that the transition can finish before the page reaches its scroll limit.
+- For a rolling counter, clip a column of numerals per digit to one text line. Offset each column by a whole number of line heights. Keep commas, units and suffixes still. Check the final value with a single accessible label, including after mobile line-height changes and with reduced motion.
+
+## Following a CMS row
+
+Attach the Follow cursor to the list on the page. Map each row wrapper to the corresponding photo variant and use a transparent rest state. Keep the moving photo clear of pointer targets. Let the full row control its highlight and the arrow inside its button. Keep the photo stack aligned with the CMS sort order and filters. Test fast movement across several rows, leaving the list and opening the correct detail page. Provide a visible touch layout that works without hovering.
+
 ## Clipped hover zoom and responsive photo steps
 
 - For a card photo, clip the existing aspect-ratio frame and keep the caption and link stationary. Give a shared photo component a CMS-bound image property. Fill the frame in both axes. In its native Hover variant, scale only the centered image from 1 to 1.06 over 0.5 s. Clear conflicting opacity effects. Check that the crop returns on leave and that the image opens the correct record.

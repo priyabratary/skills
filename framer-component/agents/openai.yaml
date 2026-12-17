@@ -1,0 +1,4 @@
+interface:
+  display_name: "Framer Component"
+  short_description: "Build, test and prepare a reusable Framer component"
+  default_prompt: "Use $framer-component to prepare my component, interactive demo and Marketplace draft for review."

@@ -7,6 +7,8 @@ description: Build and review native Framer websites against Figma designs using
 
 Use Framer’s canvas, Stacks, Grids, Text Styles, components, variants, forms, and built-in interactions. Keep the implementation native throughout. Exclude custom code, code components, code overrides, injected CSS or JavaScript, and embedded substitutes for native interactions.
 
+For a standalone product intended to be copied into other projects, use `framer-component` when available for demo controls, installation checks and release preparation. Preserve native site layers and keep any explicit code exception scoped to the authorized product.
+
 For template handoff, use `framer-template-documentation` for editor guides and `framer-marketplace-listing` for public listing copy when available. Keep the same verified command names across both. A request to update documentation alone leaves the website and its interactions unchanged.
 
 ## Start from the design
@@ -14,6 +16,14 @@ For template handoff, use `framer-template-documentation` for editor guides and 
 When the user supplies Figma, inspect the actual frame at its design viewport. Record the content edges, column widths, text styles, line breaks, spacing, image crops, and component states. Match that frame. Use the defaults below for new designs, unspecified breakpoints, or an explicit request to change spacing. Preserve existing native components and variant connections when editing a site.
 
 Define shared Color and Text Styles before building sections. Respect the project’s palette limit and reuse its shades in every state. When the brief calls for stock only, keep the approved photographs. Check the compressed image at its largest rendered crop and hover scale. Replace a soft source with a sharper original before compressing it again.
+
+## Use three breakpoints
+
+Use exactly Desktop, Tablet and Mobile on every page and shared layout template. Start at 1200, 810 and 390 px. Never add a fourth page or template breakpoint. To match a wider Figma frame, resize the Desktop preview to the design width. Check the narrow end of Desktop and the widths between breakpoints too.
+
+When consolidating an existing site, inspect the extra breakpoint’s overrides first. Carry important differences into responsive stacks and image crops, then remove the redundant breakpoint. Verify content, CMS links, counter line heights, navigation and form redirects across all three sizes.
+
+For site-wide fixed navigation, use one instance in the shared layout template, pinned to the top above the page placeholder. Keep the same horizontal content cap and gutters as the page. Reserve room under the header and set scroll margins to its closed height. Test an anchor link from a detail page and close the mobile menu after each link. Keep any explicitly approved third-party exception limited to its named project and device.
 
 ## Use Fit and Fill
 
@@ -100,6 +110,16 @@ Use [responsive photo steps](references/native-patterns.md#responsive-photo-step
 
 For an existing project-wide rename, use Framer MCP when connected. Check the project title, site and page metadata, the shared layout's Navigation and Footer, component defaults and overrides, CMS field labels and values, and the project’s editor guides and skills. Use native text replacement to preserve formatting and recheck any breakpoint with its own copy. Inspect guide screenshots and optional logo artwork for text baked into the images. Regenerate guide cover previews from the updated guide frames where possible. Use the existing business address until an updated contact destination is confirmed.
 
+## Centered navigation
+
+Center a desktop link group in the viewport with equal Fill stacks on both sides. Align the brand to Start and the actions to End. Use the same minimum width on both stacks, sized for the wider group. Give the center links Fill width, a design-specific maximum and Space Between. Allow for the outer padding and two column gaps at the narrowest desktop width. Check the midpoint in both initial and scrolled states. Reset side minimums to zero in compact variants and verify the logo, toggle and open menu order.
+
+## Full-width compact menus and rolling phone numbers
+
+For a full-width mobile menu, remove horizontal padding on the fixed wrapper and shared header in both the initial and scrolled states. Give the compact navigation Fill width and put the inset on its own content. Check the open panel against both viewport edges. Start closed and reset the menu on logo, section, phone and page taps.
+
+For a phone link with the same roll as the navigation, use a single accessible tel link around the icon and a native Default/Hover component. Bind both copies of each digit to the same editable value. Clip each column to one line, move its inner stack upward by the line height on hover and copy the navigation stagger. Check that the component background is transparent and the visible number, accessible name and dial destination agree.
+
 ## Form confirmation pages
 
 Create a native confirmation page and set the form’s On Success redirect to its route. Confirm the saved redirect at each breakpoint, and verify the return link and page layout in Preview. For a compact return link over a photo, group the label and decorative arrow in a single native link with an 8px gap and a 44px minimum target height. Keep the arrow in a fixed-size track inside the link component. Use the shared directional arrow motion. If the reference calls for a short nudge, move the arrow 4 px along each axis. Check hover on the label and mouse leave in interactive Preview.
@@ -107,6 +127,10 @@ Create a native confirmation page and set the form’s On Success redirect to it
 For native date and time fields, set Icon Color on the inputs themselves. Use the same shared color style as the Select chevron when the form calls for matching indicators. Keep the date and time types and labels so the browser supplies its own controls. Check the icons, picker access, and validation with pointer, touch, and keyboard.
 
 ## Sequence a hero entrance
+
+When a subject should enter after a wordmark, check every copy of the photo for that subject. Start with a clean crop of the same photograph. If a foreground object should arrive first and stay still, isolate it with its own native mask above the moving subject. Keep the wordmark between the full photo and the masked subject. Give both copies the same native Appear delay, duration, easing and offset at each breakpoint. Use smaller offsets on narrow screens. Keep navigation usable throughout.
+
+Verify the opening with the subject hidden, then replay from a fresh load in Preview. Check for an early silhouette, double edges or movement in the stationary foreground. Compare the settled section with its original screenshot and confirm the text and photo bounds at each breakpoint.
 
 Use the existing paragraph layer’s native Text Effect with On Appear and Per Word. For a subtle 3D fade, start at zero opacity, with a small vertical offset and X-axis tilt. Use a short ease-out and stagger the words. Start the decorative layer’s native Appear effect just after the last word settles. When a positioned image should pop in place, leave the breakpoint positioning on the outer frame and animate scale and opacity on an inset artwork layer. This keeps the image centered while it scales. Replay from a fresh load in Preview at each breakpoint to check the order and final layout.
 
@@ -130,6 +154,14 @@ On the repeated card wrapper, use the CMS detail page and bind the slug from the
 
 For [paired CMS rows and photos](references/native-patterns.md#responsive-photo-steps-and-cms-links), keep the source, order, filters and offset in sync. For a curated Next card, bind the title, image and slug through the same reference to another record. Check the final link in the sequence.
 
+## Follow the pointer with a CMS photo
+
+For a service list with a moving photo, assign a native Follow cursor to the list on the page. Give it a transparent Rest variant and one variant for each featured item. Set each page-level row wrapper to the matching cursor variant. Keep the link, highlight and arrow inside the row component. Check the effect in Preview because a cursor assigned only inside a nested component can fail to switch.
+
+Clip a vertical CMS photo stack inside a portrait frame. Move the stack by one photo height per item and keep the list order in sync with the links. Disable pointer events on the decorative layers. On touch layouts, show a photo in the layout and keep the links available without hover.
+
+For an edge-to-edge sweep, let the link fill the section and cap the width of its inner content. Use the whole row’s Hover variant to drive the shared Button’s active state. Move the outgoing arrow one icon width in its pointing direction and bring the duplicate in from the opposite side. Verify all photos, click through the portrait, and check that the arrow and highlight reset on exit.
+
 ## Zoom a CMS photo inside a card
 
 Use a [shared clipped photo component](references/native-patterns.md#zoom-and-rolling-arrow-on-linked-cms-cards). Bind the CMS photo on the instance and scale only the inner image on Hover. Keep the caption, corners, frame size and linked destination stable.
@@ -142,15 +174,43 @@ Use a native Ticker for continuous motion. Use a Carousel for distinct slides wi
 
 Use a native item component with Text and Image variants and two content controls for the label and logo. Keep the item background transparent and size it to fit its visible content. Give the image a fixed height and fit-to-image width. Replace text items in their existing ticker positions and preserve the ticker, separators, and fade. Test both variants on each breakpoint and restore the original content after checking.
 
+For directional controls, put the Ticker in a native component with Left and Right variants. Change only the ticker direction and the button targets. Place both arrows outside the moving row. Keep each pair of targets within its responsive layout and check both directions and the loop in Preview.
+
+## Roll figures into view
+
+For an odometer effect, put a separate Fit Content text column for each digit in a bottom-aligned horizontal stack. Clip the stack to one line. Use one numeral per line from zero to the final digit, cycling through nine back to zero for a rolling zero. Leave punctuation and suffixes still. Allow space for the widest numeral. Give the row an accessible label with the complete value and hide the individual columns from assistive technology.
+
+Use a native Layer in View entrance on each column with opacity 1 and a positive Y offset equal to the number of steps times the line height. Stagger columns from left to right. Match the text style and page breakpoint thresholds, then set the clipping height and Y offsets at each breakpoint. Check a fresh scroll in Preview, including the comma clearance and settled values.
+
 ## Sequence scroll reveals
 
 Use a short native Text Effect on section headings and a Layer in View effect on each card. Let cards near each other start slightly apart and finish at full opacity. Time each card from its own viewport entry on mobile. Remove overlapping entrance effects on parent groups so the same content does not fade twice. Check a fresh Preview load at each breakpoint.
+
+For a layered hero, use Scroll Speed on the background wordmark and keep the worker or other foreground subject aligned with its mask. Framer stores speed as a percentage. A speed of 86 moves the layer 86 px for every 100 px of scrolling. Check the result in Preview, reduce the difference on tablet, and disable it on phone when space is tight.
+
+For a photo that settles as it enters, use a native Layer in View Scroll Transform on the image inside its clipped frame. Ease from about 1.08–1.10 scale to 1 on desktop. On phone try 1.045 to 1. Keep the caption outside the transform and put the hover zoom on a separate inner layer. Verify the resting crop, hover, and reverse scroll. Leave Replay off for timed reveals and check the reduced motion setting.
+
+For an image that rises from below a clipped footer, trigger a Scroll Variant on the stationary footer instance. Match each responsive resting state to an entrance variant with only the image below the frame. Use a spring on that image and keep the CTA and navigation still. A Layer in View effect on an image that starts completely offscreen can miss its trigger. In Preview, verify the image appears at the end of a short viewport and stays visible after a return scroll.
 
 ## Reuse sections on new pages
 
 Point project skills to the linked component and its permanent source section. Verify those references when a temporary draft is removed. After copying a section, check the final parent widths, breakpoint variants, local interaction targets and button destinations.
 
 For [native before-and-after photo tabs](references/native-patterns.md#responsive-native-before-and-after-photo-tabs), use Fill width and Fit Content height on the instance. Size the split photo with Fit Image so both halves stay visible. Check every mobile state for the selected tab and the action below it.
+
+## Align corners across variants
+
+When asked to match button corners, read the primary filled button’s radius. Apply it to the visible frame of each inset photo, card, panel and framed control. Clip a zooming photo on its stationary parent. Check the hover pair and any explicit breakpoint overrides after changing the source. Preserve flush section edges, custom silhouettes, brand artwork and decorative dots. Verify resolved values and rendered pages at all three breakpoints.
+
+For a caption that meets the next section, keep the exposed top corners rounded and set both lower radii to zero. Match the background below and check for a seam at each width after the image reveal settles.
+
+## Reuse a booking form on CMS detail pages
+
+Use display variants on the same native form. Keep the submit connection, states and success redirect. Bind a hidden service input through a component variable to the current CMS title. Hide irrelevant fields and clear required validation for those fields only in the new variants. Link each local action to the current CMS slug and named section. Verify the anchor in Preview. Check computed heading tags again after applying a text preset and preview the longest CMS title.
+
+## Present a project comparison
+
+Use [paired project photos](references/native-patterns.md#before-and-after-on-a-project-page) for an optional comparison on a project detail template. Preserve the existing CMS structure and keep the finished gallery independent.
 
 ## Verify in Framer Preview
 
