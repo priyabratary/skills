@@ -18,7 +18,7 @@ Start with the requested deliverable. A request for a byline, screenshot or demo
 
 Choose a useful first state on a fresh paste. For each public control record its exact label, default, valid values or range, units, dependencies and observable effect. Put the primary adjustment first. Hide dependent settings when inapplicable. Preserve meaningful zero and off states when reading defaults.
 
-Change one control at a time. Check minimum, typical and maximum values, reset and two differently configured instances when supported. Confirm that adjusting one instance leaves the other unchanged. For a page-wide effect, check for a second instance in the layout or demo wrapper and test route changes for duplicate behavior.
+Change one control at a time. Check minimum, typical and maximum values, reset and two differently configured instances when supported. Confirm that adjusting one instance leaves the other unchanged. Keep effects local to each instance. Check that input outside the component reaches the host page normally. For any scroll product, read [the containment and input tests](references/scroll.md) before designing its controls.
 
 For a separately authorized code product, use `framer-component-best-practices` if available. Match editor defaults to runtime defaults. Keep static canvas rendering safe, remove listeners and scheduled work on disable or unmount, and verify that the product works without demo files.
 
@@ -36,6 +36,6 @@ For a separately authorized code product, use `framer-component-best-practices` 
 2. Paste into a clean test canvas when available. Check the asset identity, default size, controls, links and behavior outside the source project. Delete or disable only the test instance and confirm normal behavior returns. If a clean paste was unavailable, report it as unverified.
 3. Compare the resulting behavior in interactive Preview with the intended outcome. Distinguish local simulations, editor renders, browser tests and the currently published version. Report any gap without implying the draft is live.
 
-For a wheel or trackpad effect, read [the scroll test procedure](references/scroll.md). For component listing fields, thumbnails, version changes or a submission kit, read [the release checklist](references/release.md). Its optional [URL checker](scripts/check_links.py) compares captured fields locally.
+For component listing fields, thumbnails, version changes or a submission kit, read [the release checklist](references/release.md). Its optional [URL checker](scripts/check_links.py) compares captured fields locally.
 
 Keep preparation, uploads, site publication, Marketplace submission and social posting separate. Carry out only the actions the user requested. For a draft, stop before publishing and distinguish filled fields from a confirmed save.

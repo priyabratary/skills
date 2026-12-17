@@ -1,10 +1,16 @@
 # Testing a scroll component
 
-Use these checks for a page-wide wheel effect. Adapt the names and values to the product.
+## Keep scrolling inside the component
+
+Use a bounded, focusable overflow frame with an accessible label. Expose a Content slot for a taller stack. Test with a 900 px stack in a 420 px frame. Empty or short content must leave page input alone. Show setup help on the design canvas. Keep the demo controls separate from the installed product.
+
+For an explicitly authorized code component, attach any wheel listener only to the component’s own scroll element. Change only its scrollTop. Avoid global input handlers, host scrolling APIs and event path scans. If a nested control needs protection, confirm the target is inside the viewport and stop at the viewport boundary. Cancel only a gesture this frame can actually consume. Release pending animation frames and local listeners when disabled or unmounted.
+
+Before release, inspect the source and the resolved component version. In a browser, put two instances next to a normal page region. Verify independent travel, normal wheel input outside both, and browser handoff at each edge. Repeat with no overflow, a nested scroll box, form inputs and reduced motion. Compare saved code with the tested build. When replacing a former global effect, retire its empty installation layer, update setup instructions and check every copied URL. A successful build alone cannot establish Marketplace approval.
 
 ## What to measure
 
-Start far enough from both ends of a tall page that the largest test gesture can finish. Wait for earlier motion to stop. Use the same viewport, input source, starting position and wheel delta each time. Record scroll position on animation frames. A screenshot or a synthetic event that skips the browser's native wheel behavior cannot verify the whole interaction.
+Start far enough from both ends of the scrollable frame that the largest test gesture can finish. Wait for earlier motion to stop. Use the same viewport, input source, starting position and wheel delta each time. Record the frame’s scrollTop and the page position separately on animation frames. A screenshot or a synthetic event that skips the browser's native wheel behavior cannot verify the whole interaction.
 
 | Change | Evidence |
 | --- | --- |

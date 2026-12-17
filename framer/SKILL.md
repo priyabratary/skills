@@ -182,6 +182,10 @@ For an odometer effect, put a separate Fit Content text column for each digit in
 
 Use a native Layer in View entrance on each column with opacity 1 and a positive Y offset equal to the number of steps times the line height. Stagger columns from left to right. Match the text style and page breakpoint thresholds, then set the clipping height and Y offsets at each breakpoint. Check a fresh scroll in Preview, including the comma clearance and settled values.
 
+## Keep scrolling local
+
+Preserve native page scrolling for shared layouts, anchors and section effects. Use a bounded overflow frame for independently scrolling content. For an explicitly authorized scroll component, connect its content inside that frame. Avoid invisible page-wide input handlers. Test wheel input inside and outside the frame, both edges, nested controls, keyboard and touch. Check that the fixed header and anchor offsets still work.
+
 ## Sequence scroll reveals
 
 Use a short native Text Effect on section headings and a Layer in View effect on each card. Let cards near each other start slightly apart and finish at full opacity. Time each card from its own viewport entry on mobile. Remove overlapping entrance effects on parent groups so the same content does not fade twice. Check a fresh Preview load at each breakpoint.
