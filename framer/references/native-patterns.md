@@ -79,6 +79,18 @@ Use one linked instance for a tabbed comparison with a single split photo per su
 - **Action.** Give the tabs room to wrap. Stack the linked button below them on Phone. Bind its link in every variant and set the actual destination on the page instance. Check visibility overrides, label contrast and the button’s hover and return.
 - **Verification.** Render an instance inside its real section at desktop, tablet and narrow phone widths. For example, a 320 px viewport with 20 px gutters leaves 280 px for an 1800 × 1005 image, which should be about 156 px tall. Check the outer edges, both labels, one active tab, the action and the next section. Keep these dimensions as a test case and let the photo determine its height.
 
+## Selectable comparison gallery
+
+Use this layout when the reference shows a central comparison and narrow previews on either side. Check the service list first. Choose one matched pair per subject. Start with the original files and align landmarks, camera angle and crop before compressing. Keep source details in the editor guide. Do not add stock notices or make claims about the results shown.
+
+1. Expose numbered Before and After image fields on the native gallery. Bind the central comparison to both fields. Bind each preview to that subject’s After field so an editor replaces a photo only once. Use descriptive accessible names on the preview buttons.
+2. Keep the row at Fill width. Reserve the reference proportion for the clipped central window and give each preview an equal share of what remains. One tested five-pair layout used a 1.28∶1 center at 55% on desktop, 60% on tablet and 75% on phone. Hide the outside previews on phone and keep both directions available. Follow the supplied design for actual proportions.
+3. Create one selection variant per subject at each breakpoint. Show just the selected comparison and cycle the surrounding subjects in order. Keep each preview’s image and tap destination paired. Every destination must stay in the current breakpoint. Keep the handle’s path free of invisible hit targets.
+4. When a slider retains its previous position after an image swap, give each pair its own comparison instance and switch visibility. Set the initial split to 50%. Test a real reveal by dragging in both directions. The divider should reveal a second image while the subjects stay aligned.
+5. Keep property labels in the inspector. For a handle-only design omit extra Before, After and Compare buttons. When removing controls, remove their hit areas, obsolete states and reserved padding. For requested controls below a photo, give them room inside the section so the next frame cannot block taps.
+
+Verify every pair in Preview. Drag away from center, change subjects from both sides, check the reset and cycle through the first and last pairs on phone. Check the rendered crops at the Figma width. A project-specific external slider approval never transfers to another project.
+
 ## CMS detail heroes and checklists
 
 Bind a detail hero to the same image field the homepage card uses. Use a native stack to keep the date and headline aligned to the article’s hero edge, with a maximum headline width and room for the article panel to overlap the photograph. When the hero needs a different headline from its card, use an optional CMS field and fall back to the item’s Title when it is empty.

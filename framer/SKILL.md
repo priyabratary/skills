@@ -17,6 +17,10 @@ When the user supplies Figma, inspect the actual frame at its design viewport. R
 
 Define shared Color and Text Styles before building sections. Respect the project’s palette limit and reuse its shades in every state. When the brief calls for stock only, keep the approved photographs. Check the compressed image at its largest rendered crop and hover scale. Replace a soft source with a sharper original before compressing it again.
 
+Compress every raster image before use, including CMS covers, portraits and replacements. Use TinyPNG by default or the compressor the user requests. Start with the full-resolution original and compress once. Reuse that upload across placements. Check the image on its own before upload. A Figma frame export can include labels, controls or overlays. If it does, use the original image fill, restore its crop in a clipped native frame and rebuild the requested overlays as native layers.
+
+Keep photo sources, licensing notes and placeholder status in the editing guide. Never add stock-photo notices, sourcing commentary or production notes to visitor-facing copy. Keep meaningful alt text. Avoid treating sample images as evidence of real client outcomes. Check the current services before choosing imagery and review both the main crop and the smallest preview at each breakpoint.
+
 ## Use three breakpoints
 
 Use exactly Desktop, Tablet and Mobile on every page and shared layout template. Start at 1200, 810 and 390 px. Never add a fourth page or template breakpoint. To match a wider Figma frame, resize the Desktop preview to the design width. Check the narrow end of Desktop and the widths between breakpoints too.
@@ -154,6 +158,18 @@ On the repeated card wrapper, use the CMS detail page and bind the slug from the
 
 For [paired CMS rows and photos](references/native-patterns.md#responsive-photo-steps-and-cms-links), keep the source, order, filters and offset in sync. For a curated Next card, bind the title, image and slug through the same reference to another record. Check the final link in the sequence.
 
+When a design needs a specific title to fill the width of a CMS row, show the fitted text only while the title matches the reference. Use the inverse visibility condition on an in-flow CMS title for renamed items. Keep the row proportional and let the fallback wrap. Bind the link wrapper’s accessible name to the current title and its destination to the same item’s slug. In Preview, check the link by name in the accessibility tree and open it to verify the destination. A visible fitted label can otherwise leave a link announced only by its URL.
+
+## Keep a CMS photo reveal steady
+
+For a full-width treatment list, use one repeated link and one reusable row component. Bind its title, image, category and summary to that item. Keep the fitted name in flow at zero opacity during Hover and Pressed. Pin the photograph and captions absolutely and disable pointer events on these decorative layers. Use a short fade and a small caption translation. Keep the row dimensions, padding and image scale identical across all states. Adding height on hover can move the link boundary under a stationary pointer and repeatedly switch the active row.
+
+Assign a native Follow cursor to the repeated link on the page. A transparent arrow component centered with a negative half-height vertical offset tracks the pointer. Use a normal touch link with a pressed state on phones. Test both directions of travel, particularly between the shortest and tallest rows. Confirm the next section stays in place.
+
+With fitted Anton headings, measure the visible letter edges as well as the frame width. Tune Fit scale and horizontal transform origin on each label to account for the font’s side bearings. Keep the same correction at smaller widths and inspect a screenshot at each breakpoint. Verify a new or changed CMS name appears only once.
+
+For a shallow full-width crop, multiply the largest display width by the target pixel density to determine the source width. A 4096 px WebP at quality 88 with Baoyu worked for a wide treatment banner. Compare compressors using the same original. Keep the photo at scale 1, set each CMS focal point and check the treatment area at display size. Use Preview’s Reload button if an earlier image or interaction persists.
+
 ## Follow the pointer with a CMS photo
 
 For a service list with a moving photo, assign a native Follow cursor to the list on the page. Give it a transparent Rest variant and one variant for each featured item. Set each page-level row wrapper to the matching cursor variant. Keep the link, highlight and arrow inside the row component. Check the effect in Preview because a cursor assigned only inside a nested component can fail to switch.
@@ -201,6 +217,8 @@ For an image that rises from below a clipped footer, trigger a Scroll Variant on
 Point project skills to the linked component and its permanent source section. Verify those references when a temporary draft is removed. After copying a section, check the final parent widths, breakpoint variants, local interaction targets and button destinations.
 
 For [native before-and-after photo tabs](references/native-patterns.md#responsive-native-before-and-after-photo-tabs), use Fill width and Fit Content height on the instance. Size the split photo with Fit Image so both halves stay visible. Check every mobile state for the selected tab and the action below it.
+
+For a [selectable comparison gallery](references/native-patterns.md#selectable-comparison-gallery), expose numbered Before and After image fields on the gallery instance. Keep these names in the editor. When the reference uses a drag handle and side previews, leave out separate text buttons, captions and their spacing. Each preview selects a different pair and resets the split. Keep native-only as the default. Any exception applies only to the project and slider the user explicitly approved.
 
 ## Align corners across variants
 

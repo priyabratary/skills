@@ -4,9 +4,10 @@ Layout
 • Use only Desktop, Tablet and Mobile for pages and layout templates. Start at 1200, 810 and 390 px. Never add a fourth breakpoint. Resize Desktop in Preview to check a wider Figma design.
 • Keep a site-wide fixed menu in one shared layout template. Give anchored sections the closed header height as their scroll margin and check the menu resets after a link.
 • When Figma is supplied, inspect its frame at the design viewport. Match layout, line breaks, typography, image crops, borders, and alignment. Use the defaults below for new work or when the user requests a spacing change.
-• Make sections and cards Fill width and Fit Content height. Use a centered Fill-width container with the reference Max Width. Keep long text Fill width and Fit Content height. Use Fit Content and padding for inline controls, Fill for full-row controls, and Fill plus an aspect ratio for media. Wrap or stack columns on smaller screens. Keep fixed width and height off layout layers.
+• Use Fill width and Fit Content height for sections, cards and long text. Follow the reference Max Width, including full width without a cap. Use Fit Content with padding for inline controls, Fill for full rows, and Fill with an aspect ratio for media. Wrap or stack on smaller screens.
 • Keep content in flow. Reserve Absolute for an actual overlap, such as a photo badge or an animated fill inside a button. The in-flow content or aspect ratio sizes its parent. Build editorial empty columns as Grid tracks.
-• Use native components for the header, footer, buttons, forms, and repeated UI. Place instances on pages and expose editable content and actions. Use native variants for differences in appearance and state. Never add custom code, code components, overrides, injected CSS or JavaScript, or code embeds.
+• Reuse native headers, footers, buttons, forms and variants. Expose editable properties. No code, overrides or embeds. A user-approved slider exception applies only to that slider in that project.
+• Match photos to current services. Compress each original once before use. Check the subject in wide and narrow crops. Keep source notes in the guide. Never add stock notices to the page or claim sample images as real outcomes.
 
 Space
 • Use 4, 8, 16, 32, 64 and 128 px for positive gaps and padding. Put each major section’s padding on its own background. Use 128 px at the top AND bottom on desktop, and 64 px per edge on phone. Set the page Stack gap to zero. Adjacent sections then give 256 px between content on desktop and 128 px on phone. On tablet, switch to 64 when the composition stacks.
@@ -17,8 +18,8 @@ Type
 • Set line height separately from Stack gap. REC’s desktop statement uses 40/40, Bookliva’s editorial intro 20/36, and Talkee’s course descriptions 20/28. Choose leading by the text’s job and actual font. Test multiline text and long labels at phone width.
 
 Buttons and navigation
-• Use one shared Button component with Primary, Secondary and Submit appearances and their interaction states. Expose label, icon, and action. Keep one interactive target. Use real links for navigation and native form submit behavior and states for submission. Reuse the same Form instance design wherever the form appears.
-• For a rolling phone button, keep both number copies at the same font size, line height, and width in each breakpoint. Move them vertically by their clip height and keep the icon colour consistent when required.
+• Share Button variants for Primary, Secondary and Submit. Expose label, icon and action. Use one target, real links and native submit states. Reuse the same form wherever it appears. Reuse the Form instance.
+• Match both copies of a rolling phone label at every width. Move each by its clip height. Preserve the icon colour.
 • On Hover reveal black with white text. Clip two matching arrows in one window. Move one out in its pointing direction as the other enters from the opposite edge. Slide the full-size fill’s horizontal center from 50% to 150% behind the label. For Submit reveal white with matching colored text and border. Use one timing across variants and reverse on leave.
 • Use the same three strokes in Closed and Open hamburger variants. Move the outer strokes to the middle by one stroke thickness plus their gap, rotate them +45° and −45°, and fade the middle stroke out. Link the icon and panel to the same state. Keep the toggle accessible and closed links out of the tab order.
 • For an in-flow header use Sticky at Top 0. Center desktop links between equal Fill sides sized for the wider group. For edge-to-edge drawers put gutters inside the panel. Check both scroll states.
@@ -27,10 +28,11 @@ Buttons and navigation
 
 Motion, CMS and forms
 • Use Appear for entrances, Text for word or line reveals and Scroll Transform for scroll-linked movement. Trigger reveals from visible frames. For a rising footer photo, watch the stationary footer. Clip media zoom.
-• Use native variants for rolling labels and responsive carousel autoplay. Preserve the original hit targets, manual controls, and destinations. Preview complete motion at desktop, tablet and phone widths with reduced motion and keyboard checks.
+• Use native variants for rolling labels and carousel autoplay. Preserve hit targets, manual controls and destinations across breakpoints. Test keyboard access and reduced motion.
 • For a manual phone carousel, remove delayed advances on those variants. Keep full-height swipe zones clear of links when cards only change selection. Verify both directions and wraparound.
 • When assembling pages, reference permanent source sections and linked components. Recheck Fill widths, breakpoint variants and local interaction targets after moving layers or removing a test draft.
-• For native before-and-after tabs, use one linked instance at Fill width and Fit Content height. Use Fit Image height on each split photo. Keep mobile taps in mobile variants, let tabs wrap and check that the linked action stays visible below them in every state.
+• For native photo tabs, use Fill width, Fit Content height and Fit Image on each split photo. Keep tabs in their breakpoint, let them wrap and check the action below. For a comparison gallery expose numbered image pairs, reuse After for previews and reset the split on selection. Keep field names in the inspector. For a handle-only design omit extra buttons and padding. Test both sides and drag on phone.
+• For full-width CMS titles, keep fitted names in flow during hover. Pin photos above them and fade between states without resizing. Test the linked fallback with a renamed item.
 • Bind each CMS card to its own list slug. For a Next card bind title, photo and slug through the same related record. Check each destination title.
 • Pair featured rows and photos by CMS source, order, filters and offset. Keep hover, tap and exit in the same breakpoint’s variant set.
 • Clip project photos in a shared component. Scale only the inner image to 1.06 over 0.5 s on Hover. Keep the CMS binding, caption and link intact.
@@ -38,7 +40,7 @@ Motion, CMS and forms
 • Set Icon Color on native date and time inputs. Share the Select chevron’s colour style when the indicators should match. Verify native picker access and validation.
 • For review selectors, let each portrait button fill its tap area and verify the row at the narrowest phone width. Apply matching sizes to any CMS and editable fallback versions.
 • To recolour transparent SVG artwork, use it as an alpha mask over a frame filled with a shared colour style. Preserve the artwork’s placement and effects.
-• When a buyer requests a plan-specific CMS conversion, verify the plan limit. Use an editable native List on the primary component instance to preserve repeated content and responsive layout. Compare both sources and verify interactions before removing a superseded collection.
+• For a requested CMS conversion, verify the plan limit. Use an editable List on the primary component instance. Compare layouts and interactions before retiring the old source.
 
 Preview
 Compare screenshots with Figma at the supplied width. Check desktop, tablet, phone and widths between them. Try a longer title and a field error. Test hover and return, keyboard activation, menu open/close, link navigation, and Back. Check for clipped text, double section gaps, and horizontal overflow.
