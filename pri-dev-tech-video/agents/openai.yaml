@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pri Dev Tech Video"
+  short_description: "Create screen tutorials, Shorts and YouTube release packages"
+  default_prompt: "Use $pri-dev-tech-video to edit my screen recordings into a Pri Dev Tech tutorial and prepare Shorts for review."
