@@ -11,6 +11,7 @@ Work on the requested lead. When the user says “next”, consult their ordered
 
 - Read the active project’s private profile, tracker and latest approved CV when available. Prefer the candidate’s confirmed identity over a greeting in pasted material. Recheck time-sensitive availability, rates and portfolio claims before using them.
 - Verify the official role page, recipient, required materials and route. Distinguish an open posting from a dated lead or a general introduction. Flag location, time zone, test, compensation or application constraints that affect the decision.
+- When contact details conflict, check the live contact page and email link. Label a shared inbox accurately. If the requested DM route is unavailable, save the DM locally and identify any alternative email draft separately. Send through only one approved channel.
 - Search the tracker and authorized mail for the company domain, contact, role and any recruiting-platform confirmation. Distinguish a failed attempt, a draft, a sent message, and a confirmed application. Resume the matching draft or tab. Avoid duplicate submissions across channels.
 
 ## Show relevant work
